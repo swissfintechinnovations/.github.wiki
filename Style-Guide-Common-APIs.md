@@ -147,14 +147,16 @@ paths:
       - $ref: '#/components/parameters/example'
     responses:
         '200':
-        description: OK
-        content:
-            application/json:
-        headers:
-            Example-Header:
-            schema:
-                type: string
-            description: Example header set in response
+            description: OK
+            headers:
+                Example-Header:
+                schema:
+                    type: string
+                description: Example header set in response
+            content:
+                application/json:
+                $ref: '#/ref/to/not-existing/json/reference-object'
+
 components:
   parameters:
     example: 
