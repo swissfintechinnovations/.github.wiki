@@ -27,6 +27,8 @@ In the following table, we state the response codes and describe their intended 
 |               |                           |                   |
 | 200           | OK                        | The 200 (OK) status code indicates that the request has succeeded. The content sent in a 200 response depends on the request method. For more details, we refer to [Table 6 of RFC 9110 Section 15.3.1](https://www.rfc-editor.org/rfc/rfc9110.html#table-6). |
 | 201           | Created                   | The 201 (Created) status code indicates that the request has been fulfilled and has resulted in one or more new resources being created. |
+|202            | Accepted                  | The 202 (Accepted) status code indicates that the request has been accepted for processing, but the processing has not been completed. The request might or might not eventually be acted upon, as it might be disallowed when processing actually takes place. There is no facility in HTTP for re-sending a status code from an asynchronous operation. |
+| 204           | No Content                | The 204 (No Content) status code indicates that the server has successfully fulfilled the request and that there is no additional content to send in the response content. Metadata in the response header fields refer to the target resource and its selected representation after the requested action was applied. |
 | 3xx           | Redirection               |                   |
 |               |                           |                   |
 | 4xx           | Client Error              |                   |
@@ -55,6 +57,18 @@ In detail, a problem detail JSON object must provide the following members ([see
 - instance (string) - A URI reference that identifies the specific occurrence of the problem.
 
 For more details, please refer to the Examples section and follow [RFC 7801](https://www.rfc-editor.org/rfc/rfc7807).
+
+## HTTP Status Code Response Conventions
+
+**Error Responses**  
+For security reasons, we suggest to response with 404 error code messages only nevertheless which kind of error is occurred. 
+However, if devices/network components are not able to send unified error messages it might be acceptable to 
+But keep in mind that this behavior might lead to serious security issues.
+
+**General Responses**  
+For non-error responses we include business-case examples to the specified response objects showing how specific status codes are used. So if one is uncertain which response code to use, these examples can be used as a reference and should give an insight how status codes are handled within the Common APIs.
+
+---
 
 ## Example
 In this section, we provide a full example of a common API response. The Response is defined as follows:
@@ -122,24 +136,3 @@ commonErrorType:
         - /problems/SERVICE_UNAVAILABLE
     example: '/problems/TECHNICAL_ERROR'
 ```
---- 
----
-
-## 404 Discussion -- To be discussed and deleted afterward
-1. Suggestion (preferred)  
-Use JSON problem details standard to express the occurred error (in this case, the database delivers no data). So the HTTPS response code only needs to indicate that the requested resource is not available. We suggest response code 204 (No Content) since no user error occurred, but to indicate that the action is not performed as expected. For the JSON problem detail, we suggest the following parameters (fill in explicit resource):
-
-```
-{
-    "type": "/problems/DATABASE_REQUEST_EMPTY",
-    "title": "The requested resource isn't listed in the Database.",
-    "detail": " Due to missing [resource] the requested action couldn't be processed.",
-    "instance": "/reference/to/resource",
-}
-```
-2. Suggestion  
-The HTTP response code 207 (Multi-Status Response, [RFC 4918, section 13](https://www.rfc-editor.org/rfc/rfc4918#section-13)) indicates several distinct responses on different actions. This might help to overcome a 404/200/xxx discussion on how to respond. E.g. 207 could be used to show API user: see there are no technical issues (200), but there occurred other things which might be failed (empty database request, ...). 
-(I guess using 207 this way is not intended, but still provides more clarification.)
-
----
----
