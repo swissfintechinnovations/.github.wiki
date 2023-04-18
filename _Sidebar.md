@@ -13,7 +13,7 @@
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
 
 **Appendix**
-- [Best Practices ISO 23029]()
+- [Best Practices ISO 23029](https://github.com/swissfintechinnovations/.github/wiki/Best-Practices-ISO-23029)
 
 **Repo Wikis**
 - [general wiki](https://github.com/swissfintechinnovations/.github/wiki)
