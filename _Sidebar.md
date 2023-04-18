@@ -10,6 +10,7 @@
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
 
 **Repo Wikis**
+- [general wiki](https://github.com/swissfintechinnovations/.github/wiki)
 - [ca-mortgage](https://github.com/swissfintechinnovations/ca-mortgage/wiki)
 - [ca-payment](https://github.com/swissfintechinnovations/ca-payment/wiki)
 - [ca-card](https://github.com/swissfintechinnovations/ca-card/wiki)
