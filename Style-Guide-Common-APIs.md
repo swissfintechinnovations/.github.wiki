@@ -3,7 +3,7 @@
 ## General Remarks and Style Guide
 
 ---
-TL;DR here are your style rules:
+Here are your style rules:
 - best practice yaml syntax
 - dicts/lists with dash style
 - only necessary quotes, if you have to use them use single quotes
