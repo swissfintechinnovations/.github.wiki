@@ -2,37 +2,53 @@
 
 ## General Remarks and Style Guide
 
----
-Here are your style rules:
-- best practice yaml syntax
-- dicts/lists with dash style
-- only necessary quotes, if you have to use them use single quotes
-- use references for items repeated more than 2 times
-- note the order of fields (nice to have) 
---- 
-
 **Best practice yaml syntax**  
 APIs are defined according to the [OpenAPI Specification (OAS)](https://swagger.io/specification/). OAS specifies OpenAPI documents in either YAML or JSON style. SFTI APIs follow the YAML style. Besides the general Schema (c.f. [Swagger documentation](https://swagger.io/specification/#schema)) we make some additional conventions for reasons of consistency.
-Further information regarding general implementation guidelines can be found on your internal [confluence page](https://c-a-p-s.atlassian.net/wiki/spaces/PUB/pages/2586312790/Implementation+Guidlines).
 
-**Dicts and lists with dash style**   
-Use just one item per line for any kind of list and dictionary to achieve better readability. For example, 
-```
-enum: [a, b, c]
-``` 
-becomes 
-```
-enum:
-    - a
-    - b
-    - c
-``` 
+The style guides are checked automatically by [yamllint v1.31.0](https://github.com/adrienverge/yamllint) on every created Pull Request. 
+The pipline automatically checks that the above defined guidelines are applied to the ca-APIs comprehensively. 
+Please keep warnings at a minimum and ignore them only if its reasonable. Be aware that this linter is still a static checking of the provided code, so it might be possible to fool the linter and bypass the rules. Also this is not desired.
 
-**Quotes**  
-Furthermore, use strings without quotes whenever possible, i.e., use `key: value string` instead of `key: 'value string'`. If quotes can not be omitted we use single quotes to fit strings together, for example `key: 'This value : requires quotes'`.
+**Style Guide Rules**  
+- Braces  
+  Only empty braces `()` and `{}` are allowed. Otherwise use indents and dashes to avoid braces. Empty braces must not contain whitespace. 
+- Brackets  
+  Only empty brackets `[]` are allowed. Otherwise use indents and dashes to avoid brackets. Empty brackets must not contain whitespace. 
+- Colons  
+  No whitespace must be present before a colon, and exactly one after a colon.
+- Commas  
+  No whitespace must be present before a comma, and exactly one after a comma.
+- Comments  
+  Comments must be start with a hashtag followed by a whitespace (`# `) sequence, shebangs (`#!`) are ignored. Inline comments require at least 2 whitespace between code and comment.
+- Comments-indentation  
+  Comments should be aligned with and intended as their corresponding content. 
+- Empty-lines  
+  In a yaml file only 2 consecutive empty-lines are allowed. No empty-line should be added at the begging or the end of a file.
+- Empty-values  
+  Empty values should be omitted and explicitly stated as empty.
+- Hyphens  
+  After a dash e.g used in dict there must be exactly one whitespace.
+- Indentation  
+  Indentions are considers to be 2 spaces long and have to be consistent in the number of indents. Multi-line strings must also be indented as the first line.
+- Key-duplicates  
+  No key duplicates are allowed.
+- New-line-at-end-of-file  
+  At the end of the file there must be exactly one new-line following the POSIX standard.
+- New-lines  
+  When committing changes to GitHub one must ensure that line endings are converted into unix newlines.
+- Quoted-strings  
+  Strings must only be quoted when necessary except regex pattern indicated by the `pattern: ` keyword. When needed, strings must be quoted with single quotes. Quoted quotes are allowed.
+- Trailing-spaces  
+  Whitespaces at line endings must be removed. Multiline documentation strings (ideally using the yaml multiline formatter) are excepted from this rule. Those comments may end with double spaces in the end to indicate a markdown new-line.
+- Truthy  
+  As truth values only `true` or `false` should be used.
 
-**References**  
-If parameters or other blocks of the API is used multiple times, you may consider using references to reuse code. As a rule of thumb, we recommend using references from a 3 times occurrence onward to improve code maintainability and uniformity. 
+For any yamllint error you might might not understand (yamllint error messages are sometimes kind of cryptic) please refer to the official [yamllint documentation](https://yamllint.readthedocs.io/en/stable/index.html) and map the defined [rules](https://yamllint.readthedocs.io/en/stable/rules.html) to the SFTI [yamllint configuration file](https://github.com/swissfintechinnovations/.github/blob/main/workflows/.yamllint), since this style guide closely follows those configured rules.
+
+**Field order**  
+See Nice to Have section.
+
+
 
 **Field order**  
 See Nice to Have section.
