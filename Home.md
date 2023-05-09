@@ -5,4 +5,4 @@
 ***
 
 Welcome to the wiki for the basics!
-Please use the <b>menu to the right</b> to navigate through the available content.
+Please use the **menu to the right** to navigate through the available content.
