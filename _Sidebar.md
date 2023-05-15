@@ -14,6 +14,7 @@
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
 
 **Appendix**
+- [License](https://github.com/swissfintechinnovations/.github/wiki/License)
 - [Best Practices ISO 23029](https://github.com/swissfintechinnovations/.github/wiki/Best-Practices-ISO-23029)
 
 **Repo Wikis**
