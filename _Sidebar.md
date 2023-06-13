@@ -11,7 +11,10 @@
 - [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
 - [GitHub Actions](https://github.com/swissfintechinnovations/.github/wiki/Github-Actions)
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
+
+**Release Management**
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
+- [Release Roadmap Template](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Template)
 
 **Appendix**
 - [License](https://github.com/swissfintechinnovations/.github/wiki/License)
