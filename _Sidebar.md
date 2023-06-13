@@ -15,6 +15,7 @@
 **Release Management**
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
 - [Release Roadmap Template](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Template)
+- [Release Roadmap Example](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Example)
 
 **Appendix**
 - [License](https://github.com/swissfintechinnovations/.github/wiki/License)
