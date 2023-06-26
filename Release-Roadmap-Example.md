@@ -14,12 +14,12 @@ We provide a sample example for reference purposes.
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 
 - v3.0.1 - dd.mm.yy : bugfix
-- v3.0.0 - dd.mm.yy : mayor release
+- v3.0.0 - dd.mm.yy : major release
 - v2.3.0 - dd.mm.yy : feature improvement
 - v2.2.0 - dd.mm.yy : feature improvement
 - v2.1.1 - dd.mm.yy : bugfix
 - v2.1.0 - dd.mm.yy : feature improvement
-- v2.0.0 - dd.mm.yy : mayor release
+- v2.0.0 - dd.mm.yy : major release
 - v1.4.1 - dd.mm.yy : bugfix
 - v1.4.0 - dd.mm.yy : first poc
 
