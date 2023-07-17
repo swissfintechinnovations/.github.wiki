@@ -9,7 +9,7 @@ All SFTI repos are using the same yamllint configuration to ensure uniform style
 
 ## Release Pipeline
 
-To simplify the release process, releases are created with this pipeline. The operational description of the release process is the responsibility of each CA repo and is documented on a corresponding wiki page. The workflow file is stored under the path ~/.github/workflows/release.yaml and can be started manually with the appropriate parameter selection. A description of the parameters is provided.  
+To simplify the release process, releases are created with this pipeline. The operational description of the release process is the responsibility of each CA repo and is documented on a corresponding wiki page. The workflow file is stored under the path {{repo}}/.github/workflows/release.yaml and can be started manually with the appropriate parameter selection. A description of the parameters is provided.  
 
 The pipeline and the content of the release body is preceded by a documentation of the planned release in the wiki of the corresponding repo. The structure of this documentation is defined in the [.github wiki](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Template) and must be followed for the successful execution of the pipeline.
 
