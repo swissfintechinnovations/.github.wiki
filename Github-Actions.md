@@ -17,4 +17,5 @@ Note: only selected users can start this action successfully.
 
 The release workflow is structured as in the following schema. 
 
-![release-workflow](https://github.com/swissfintechinnovations/.github/assets/116151702/b3726e1d-c155-4d68-9309-bc942a55b0ec)
+![release-workflow](https://github.com/swissfintechinnovations/.github/assets/116151702/7a3b966c-78e9-4feb-bcf6-c9c97e4a0f20)
+
