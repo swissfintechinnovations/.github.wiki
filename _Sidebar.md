@@ -6,7 +6,7 @@
 - [Interface Structure](https://github.com/swissfintechinnovations/.github/wiki/Interface-Structure)
 - [Character Set](https://github.com/swissfintechinnovations/.github/wiki/Character-Set)
 
-**Implementation Guidelines**
+**Common Implementation Guidelines**
 - [Style Guide Common API](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
 - [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
 - [GitHub Actions](https://github.com/swissfintechinnovations/.github/wiki/Github-Actions)
