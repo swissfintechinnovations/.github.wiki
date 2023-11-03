@@ -1,4 +1,4 @@
-SFTI's Repositories, namely `.github`, `ca-mortgage`, `ca-payment`, `ca-card`, and `ca-wealth` are licensed with two different licenses. Each license is assigned to specific area of the repo.
+SFTI's Repositories, namely `.github`, `ca-mortgage`, `ca-payment`, `ca-card`, `ca-wealth`, and `ca-pension` are licensed with two different licenses. Each license is assigned to specific area of the repo.
 
 
 ## CC BY-NC-ND 4.0
