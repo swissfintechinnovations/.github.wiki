@@ -49,12 +49,6 @@ For any yamllint error you might might not understand (yamllint error messages a
 See Nice to Have section.
 
 
-
-**Field order**  
-See Nice to Have section.
-
-
-
 ## How to Document? Our Documentation Guide
 
 ---
