@@ -22,7 +22,7 @@ For Common API relevant ISO 23029 design principles.
 >    Idempotency shall be considered upfront for a Web API. 
 
 ## Resource Path
-The resource path is a chain of one or more resource hops with the following components: `/[Resource Type]/[Resource ID]` --> e.g. /payments/23564323
+The resource path is a chain of one or more resource hops with the following components: `/[Resource Type]/[Resource ID]` (e.g. /payments/23564323)
 >    The standard pattern is to use names for resources that are in the plural form to designate the collection of resources of the same type (e.g. ‘orders’, not ‘order’). The most widely used character case convention for resource types is spinal-case. Words are in lower case and separated with hyphens.
 >    The last resource hop in the resource path is the effective target of the API request. If this hop has, this means the target is actually the single resource which matches with the ID. If not, the target is the collection of all accessible resource IDs.
 
