@@ -94,4 +94,11 @@ The structure of the request/response is described in the following in the categ
 - Request: Attributes within the content parameter set of the request
 - Response: Attributes within the content parameter set of the response, defined in JSON
 
+## Body Parameters Naming Conventions
+> In accordance with TBG (The Berlin Group) conventions.
+The following naming conventions are used for body parameters:
+- spinal-case (small letters) on path level
+- Spinal-case (starting capital letters) on HTTP header level and 
+- lowerCamelCase for query parameters and JSON based content parameters.
 
+This also includes acronyms: No uppercase for standard acronyms, even if it may be less readable (e.g. the abbreviation for the International Bank Account Number, which is named iban here).
