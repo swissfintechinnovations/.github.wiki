@@ -8,7 +8,7 @@
 
 **Common Implementation Guidelines**
 - [Style Guide Common API](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
-- [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
+- [Principles and Standards](https://github.com/swissfintechinnovations/.github/wiki/Principles-and-Standards)
 - [Pagination](https://github.com/swissfintechinnovations/.github/wiki/Pagination)
 - [GitHub Actions](https://github.com/swissfintechinnovations/.github/wiki/Github-Actions)
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
