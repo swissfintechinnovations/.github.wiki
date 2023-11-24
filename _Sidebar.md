@@ -28,3 +28,4 @@
 - [ca-payment Wiki](https://github.com/swissfintechinnovations/ca-payment/wiki)
 - [ca-card Wiki](https://github.com/swissfintechinnovations/ca-card/wiki)
 - [ca-wealth Wiki](https://github.com/swissfintechinnovations/ca-wealth/wiki)
+- [ca-pension Wiki](https://github.com/swissfintechinnovations/ca-pension/wiki)
