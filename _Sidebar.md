@@ -4,6 +4,8 @@
 **Introduction**
 - [Working Group](https://github.com/swissfintechinnovations/.github/wiki/Working-Group)
 - [Principles of Cooperation](https://github.com/swissfintechinnovations/.github/wiki/Principles-of-Cooperation)
+
+**Basics**
 - [General Remarks](https://github.com/swissfintechinnovations/.github/wiki/General-Remarks)
 - [Interface Structure](https://github.com/swissfintechinnovations/.github/wiki/Interface-Structure)
 - [Character Set](https://github.com/swissfintechinnovations/.github/wiki/Character-Set)
