@@ -4,6 +4,7 @@
 **Introduction**
 - [Working Group](https://github.com/swissfintechinnovations/.github/wiki/Working-Group)
 - [Principles of Cooperation](https://github.com/swissfintechinnovations/.github/wiki/Principles-of-Cooperation)
+- [Aspired Solution](https://github.com/swissfintechinnovations/.github/wiki/Aspired-Solution)
 
 **Design Basics**
 - [General Remarks](https://github.com/swissfintechinnovations/.github/wiki/General-Remarks)
