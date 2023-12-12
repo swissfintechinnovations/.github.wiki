@@ -29,6 +29,7 @@
 **Appendix**
 - [Glossary](https://github.com/swissfintechinnovations/.github/wiki/Glossary)
 - [License](https://github.com/swissfintechinnovations/.github/wiki/License)
+- [Legal Notice](https://github.com/swissfintechinnovations/.github/wiki/Legal-Notice)
 - [Best Practices ISO 23029](https://github.com/swissfintechinnovations/.github/wiki/Best-Practices-ISO-23029)
 
 **Repo Wikis**
