@@ -32,11 +32,9 @@ The Common API work group maintains regular contacts to the _Swiss Association f
 
 The vision of the Common API work group is twofold:
 
-* Create a common standard …
-… meaning that all Swiss FIs are committed to a single API standard.
+* **Create a common standard** meaning that all Swiss FIs are committed to a single API standard.
 
-* Support independent implementations …
-… meaning that each provider is free to implement the API with appropriate means, as long as the result is fully compliant with the API spec.
+* **Support independent implementations** meaning that each provider is free to implement the API with appropriate means, as long as the result is fully compliant with the API spec.
 
 ## Targets
 
