@@ -6,13 +6,10 @@ To get things done efficiently while bearing the above in mind, the participatin
 
 ### Team & Purpose
 
-First and foremost, the working group consists of exponents from SFTI’s member companies, i.e. from full or associated members.
-
-SFTI also welcomes non-SFTI representatives from banks, insurances and other companies that operate in the field of Swiss finance to join the working group.
-
-The working group addresses primarily the development of Common API specifications for FIs. 
-
-Other topics are the release management of existing API specs, basic implementation support for FIs and TPPs and other tasks that foster the proliferation of the Common API specs.
+F1. irst and foremost, the working group consists of exponents from SFTI’s member companies, i.e. from full or associated members.
+1. SFTI also welcomes non-SFTI representatives from banks, insurances and other companies that operate in the field of Swiss finance to join the working group.
+1. The working group addresses primarily the development of Common API specifications for FIs. 
+1. Other topics are the release management of existing API specs, basic implementation support for FIs and TPPs and other tasks that foster the proliferation of the Common API specs.
 
 ## Management
 
