@@ -26,6 +26,7 @@
 - [Release Roadmap Example](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Example)
 
 **Appendix**
+- [Glossary](https://github.com/swissfintechinnovations/.github/wiki/Glossary)
 - [License](https://github.com/swissfintechinnovations/.github/wiki/License)
 - [Best Practices ISO 23029](https://github.com/swissfintechinnovations/.github/wiki/Best-Practices-ISO-23029)
 
