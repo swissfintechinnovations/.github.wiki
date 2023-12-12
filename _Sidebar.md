@@ -2,6 +2,7 @@
 - [Home](https://github.com/swissfintechinnovations/.github/wiki)
 
 **Introduction**
+- [Working Group](https://github.com/swissfintechinnovations/.github/wiki/Working-Group)
 - [General Remarks](https://github.com/swissfintechinnovations/.github/wiki/General-Remarks)
 - [Interface Structure](https://github.com/swissfintechinnovations/.github/wiki/Interface-Structure)
 - [Character Set](https://github.com/swissfintechinnovations/.github/wiki/Character-Set)
