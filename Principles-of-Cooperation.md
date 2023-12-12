@@ -16,7 +16,7 @@ To get things done efficiently while bearing the above in mind, the participatin
 
 ## Management
 
-The Com1. mon API specifications shall be realized incrementally and in a release based manner.
+1. The Common API specifications shall be realized incrementally and in a release based manner.
 
 1. The specific topics are addressed by dedicated subgroups.
 
@@ -26,7 +26,7 @@ The Com1. mon API specifications shall be realized incrementally and in a releas
 
 ## Line of action
 
-The prioritizatio1. n of the business domains that are covered by the Common API specifications shall be documented in an appropriate roadmap which is managed by the work group lead.
+1. The prioritization of the business domains that are covered by the Common API specifications shall be documented in an appropriate roadmap which is managed by the work group lead.
 
 1. The roadmap of the Common API specifications shall be reviewed by SFTI member companies, as well as by third parties (e.g. by members of the SFTI advisory board). Final approval is up to the Common API work group.
 
@@ -34,17 +34,17 @@ The prioritizatio1. n of the business domains that are covered by the Common API
 
 ## Frame Conditions
 
-The API's l1. ayout shall be closely geared to existing and proven API models. Obvious candidates are finTS  and EBICS , among others. Furthermore, the API's design shall respect existing message standards wherever required. In particular, the API shall be compliant to ISO20022 and FIX .
+1. The API's layout shall be closely geared to existing and proven API models. Obvious candidates are finTS  and EBICS , among others. Furthermore, the API's design shall respect existing message standards wherever required. In particular, the API shall be compliant to ISO20022 and FIX .
 
 1. For b2c scenarios, authorization shall be implemented based on OAuth2. The authentication part depends on the implementation. Possible are OpenID Connect (OIDC) or a bank specific strong 2-way authentication. It’s by the bank to decide, which operation which authentication method needs. It is up to the decision of the spec team to decide further on this topic.
 
 1. Each core banking software provider shall provide a test system that implements the current release of the common API specification for banking.
 
 1. Access to the test environments will be open, but subject to a registration process. The latter condition is put in place not to exclude anyone, but to avoid misuse of the test infrastructure.
-1. SFTI will provide a website to the core banking software providers, where test user accounts may be registered to minimize any misuse of the testing environment.
+SFTI will provide a website to the core banking software providers, where test user accounts may be registered to minimize any misuse of the testing environment.
 
 1. A proper release management shall be put in place as well. This is to assure best possible compatibility wherever possible.
-1. If the compatibility is discontinued by breaking changes (new mayor release), then a parallel operation must be possible for an adequate time. It is up to the decision of the spec team to set the details on this topic.
+If the compatibility is discontinued by breaking changes (new mayor release), then a parallel operation must be possible for an adequate time. It is up to the decision of the spec team to set the details on this topic.
 
 ## Documentation
 
