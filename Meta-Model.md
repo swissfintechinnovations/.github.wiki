@@ -14,7 +14,7 @@ At the next level, business domains define a coherent collection of capabilities
 This is the finest level of partitioning, each defining unique and discrete business capabilities. The Service Domains are the ‘elemental building blocks’ of a service landscape. The Service Domain relates to generic capabilities that do not vary in their scope, but the definitions of the Business Domain and Business Area are classifications that are specific to a particular Service Landscape layout. The Service Landscape layout can be varied depending on use.
 
 ## Business Area Overview
-The following table shows the upper layer of the BIAN meta model (v8 - [InSite](https://bian.org/servicelandscape-8-0/) ):
+The following table shows the upper layer of the BIAN meta model ([BIAN Banking Industry Architecture Reference Model version 8.0](https://bian.org/servicelandscape-8-0/) ):
 
 1. Reference Data
 
