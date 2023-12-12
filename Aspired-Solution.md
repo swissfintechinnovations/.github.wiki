@@ -9,3 +9,5 @@ The Common API specifications will support interaction scenarios (customer cente
 
 Solution architecture for interaction scenario
 The optimum way to overcome the existing challenges is reached when the core banking soft-ware provider themselves integrate a Common API layer into their systems.
+
+(https://github.com/swissfintechinnovations/.github/blob/45e7f9f6e9a20f9ee6c259500167b486946d445c/Fig.3.png)
