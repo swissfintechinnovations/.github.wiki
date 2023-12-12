@@ -9,6 +9,7 @@
 **API Design Basics**
 - [General Remarks](https://github.com/swissfintechinnovations/.github/wiki/General-Remarks)
 - [Interface Structure](https://github.com/swissfintechinnovations/.github/wiki/Interface-Structure)
+- [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
 - [Character Set](https://github.com/swissfintechinnovations/.github/wiki/Character-Set)
 
 **Common Implementation Guidelines**
