@@ -1,5 +1,5 @@
 | Attribute names | ISO-20022 | Length |
-| :-------- | :------- | :-------: |
+| :-------- | :------- | -------: |
 | MessageID | MsgId | 35 |
 | initiatingPartyId | InitgPty | 140 |
 | requestedExecutionDate | ReqdExctnDt | 10 |
