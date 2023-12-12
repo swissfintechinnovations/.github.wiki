@@ -1,4 +1,4 @@
-Currently, offset-based pagination is still often used and is also mentioned, for example, in ISO Standard 23029 ([link](https://c-a-p-s.atlassian.net/wiki/spaces/PUB/pages/1836711954)).
+Currently, offset-based pagination is still often used and is also mentioned, for example, in ISO Standard 23029 ([link](https://github.com/swissfintechinnovations/.github/wiki/Best-Practices-ISO-23029)).
 However, cursor-based pagination is often more suitable, e.g. in case of rapidly changing data.
 Common API uses pagination where it makes sense (large return lists). Depending on the specific situation, offset- or cursor-based pagination.
 
