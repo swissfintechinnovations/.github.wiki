@@ -4,7 +4,7 @@ On the other hand, things have to be addressed carefully to groups not too manif
 
 To get things done efficiently while bearing the above in mind, the participating parties agree on the following Principles of Cooperation:
 
-Team & Purpose
+### Team & Purpose
 
 First and foremost, the working group consists of exponents from SFTI’s member companies, i.e. from full or associated members.
 
@@ -14,7 +14,7 @@ The working group addresses primarily the development of Common API specificatio
 
 Other topics are the release management of existing API specs, basic implementation support for FIs and TPPs and other tasks that foster the proliferation of the Common API specs.
 
-Management
+## Management
 
 The Common API specifications shall be realized incrementally and in a release based manner.
 
@@ -24,7 +24,7 @@ The specification processes are managed by the lead of SFTI’s Common API work 
 
 All decisions with regard to the functional range of the Common API specifications are prepared conjointly by the responsible subgroup and thereafter reviewed by the Common API work group as a whole. Final approval is also up to the work group as a whole.
 
-Line of action
+## Line of action
 
 The prioritization of the business domains that are covered by the Common API specifications shall be documented in an appropriate roadmap which is managed by the work group lead.
 
@@ -32,7 +32,7 @@ The roadmap of the Common API specifications shall be reviewed by SFTI member co
 
 The review process of the Common API specification for banking will be defined by the lead of the work group as agreed with the remaining team.
 
-Frame Conditions
+## Frame Conditions
 
 The API's layout shall be closely geared to existing and proven API models. Obvious candidates are finTS  and EBICS , among others. Furthermore, the API's design shall respect existing message standards wherever required. In particular, the API shall be compliant to ISO20022 and FIX .
 
@@ -46,7 +46,7 @@ SFTI will provide a website to the core banking software providers, where test u
 A proper release management shall be put in place as well. This is to assure best possible compatibility wherever possible.
 If the compatibility is discontinued by breaking changes (new mayor release), then a parallel operation must be possible for an adequate time. It is up to the decision of the spec team to set the details on this topic.
 
-Documentation
+## Documentation
 
 A public workspace to hold all current artefacts of the Common API specifications shall be established and maintained by SFTI. It shall make use of Confluence and GitHub.
 
