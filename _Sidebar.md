@@ -18,7 +18,7 @@
 - [Pagination](https://github.com/swissfintechinnovations/.github/wiki/Pagination)
 - [GitHub Actions](https://github.com/swissfintechinnovations/.github/wiki/Github-Actions)
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
-- [Attribute mapping to ISO-20022](https://github.com/swissfintechinnovations/.github/wiki/Attribute-Mapping)
+- [Attribute mapping to ISO-20022](https://github.com/swissfintechinnovations/.github/wiki/Attribute-Mapping-to-ISO-20022)
 
 **Release Management**
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
