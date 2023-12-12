@@ -1,7 +1,7 @@
 **Wiki**
 - [Home](https://github.com/swissfintechinnovations/.github/wiki)
 
-**Introduction**
+**Collaboration Essentials**
 - [Working Group](https://github.com/swissfintechinnovations/.github/wiki/Working-Group)
 - [Principles of Cooperation](https://github.com/swissfintechinnovations/.github/wiki/Principles-of-Cooperation)
 - [Aspired Solution](https://github.com/swissfintechinnovations/.github/wiki/Aspired-Solution)
