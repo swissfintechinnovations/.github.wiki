@@ -11,6 +11,7 @@
 - [Interface Structure](https://github.com/swissfintechinnovations/.github/wiki/Interface-Structure)
 - [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
 - [Character Set](https://github.com/swissfintechinnovations/.github/wiki/Character-Set)
+- [Meta Model](https://github.com/swissfintechinnovations/.github/wiki/Meta-Model)
 
 **Common Implementation Guidelines**
 - [Style Guide Common API](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
