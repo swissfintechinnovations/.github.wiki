@@ -1,3 +1,8 @@
+Meanwhile there are many different names for the same things.
+The following is a brief overview of the participants in the Open Banking area and their names or synonyms.
+
+![Glossary](https://github.com/swissfintechinnovations/.github/blob/45bbc7f5ef3b3aac3287ada67bfb6556736d1efb/Glossary.png)
+
 | Abbreviation | Explanation |
 | :-- | :-- |
 | AISP | Account Information Service Provider |
