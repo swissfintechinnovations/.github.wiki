@@ -2,7 +2,7 @@
 
 In the present context, the term Common API Specifications stands for the shared recommendations of APIs for financial institutions (FI), i.e. for banks and insurances.
 
-This standard may be implemented by any interested party. It does not stand for functionalities that may be used for free, nor does it reflect a concession or commitment by any involved FI even to provide it.
+These standard recommendations may be implemented by any interested party. It does not stand for functionalities that may be used for free, nor does it reflect a concession or commitment by any involved FI even to provide it.
 
 ## Foundation
 
@@ -14,27 +14,19 @@ The mandate assigned to this work group is the creation of Common API specificat
 
 ## Participants
 
-At the time of writing (July 2017), members of the following companies participate in this work group:
+The majority of members of the working group come from SFTI member companies, but in principle the working group is open to anyone who has a sufficiently concrete connection to the financial center and is interested in participating.
 
-BankingCredit Suisse, Hypothekarbank Lenzburg, Lombard Odier, Raiffeisen, UBS, Vontobel, ZKB
-
-InsuranceCSS, AXA, Helvetia, Swisslife
-
-OtherSIX, University of Zurich
-
-Basically, collaboration with this work group is not limited to SFTI member companies, albeit it is preferred that sooner or later, external collaborators also join our association.
+Cooperation with this working group is therefore not limited to SFTI member companies, even if it is desirable that external employees also join our association sooner or later.
 
 ## Working Mode
 
-Based on the feedbacks to corresponding surveys, the working mode of the SFTI's work group is set to a 3 level involvement model: A core team will be involved in the project's tasks constantly, a second group will participate selectively, and the remaining group will stay in the information loop.
+Based on the feedbacks to corresponding surveys, the working mode of the SFTI's work group is set to a 3 level involvement model: Core teams will be involved in the project's tasks constantly as dedicated stream teams, a second group will participate selectively, and the remaining group will stay in the information loop.
 
 All three groups have an equal say in decision-making processes.
 
 ## External Liaisons
 
-The Common API work group maintains regular contacts to the Swiss Commission for Standardization in the Financial Sector (SKSF). Furthermore, the work group leader is nominated as contact person for the open API topic at SKSF.
-
-On the startup side, a non-periodic informative exchange is held together with Swiss Fintech Startups.
+The Common API work group maintains regular contacts to the _Swiss Association for Swift & Financial Standards_ ([SASFS](https://www.sasfs.ch)). On the startup side, a non-periodic informative exchange is held together with [Swiss Fintech](https://www.swissfintech.org/).
 
 ## Vision
 
@@ -60,7 +52,7 @@ The Common API specifications will be developed incrementally, i.e. business dom
 
 ## Specification Documentation
 
-The Common API specifications shall documented by the use of up-to-date technologies to ease its use by software developers. Therefore, the complete documentation of the API specification will be available electronically.  The hosting of any written documentation will be done at this Confluence site. The API specs themselves will be published at GitHub. Current format is Open API 3.0 (a.k.a. Swagger).
+The Common API specifications shall documented by the use of up-to-date technologies to ease its use by software developers. Therefore, the complete documentation of the API specification will be available electronically.  The hosting of any written documentation will be done at this GitHub site. The API specs themselves will also be published at GitHub. Current format is Open API 3.0 (a.k.a. Swagger).
 
 ## Specification Implementation
 
@@ -70,11 +62,11 @@ For integration scenarios (b2b), the interface architecture shall be geared to p
 
 ## Specification License
 
-Well before the first publication of any artefact of the Swiss open finance API, the spec team shall define under which license the API spec is shared.
+Any API spec published or hosted by SFTI is shared under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) license.
 
 ## Certification
 
-To assure the compliance of an implementation of the Common API specifications, at least a best practice documentation might be provided. More preferably, a certification process shall be put in place. It is up to the decision of the spec team which institution this responsible for this process. Possible candidates are SKSF or SFTI, just to name a few.
+To assure the compliance of an implementation of the Common API specifications, at least a best practice documentation might be provided. More preferably, a certification process shall be put in place. It is up to the decision of the stream team which institution this responsible for this process. Possible candidates are SASFS or SFTI, just to name a few.
 
 ## Usage
 
