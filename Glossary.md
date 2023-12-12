@@ -1,5 +1,5 @@
 | Abbreviation | Explanation |
-| -- | -- |
+| :-- | :-- |
 | AISP | Account Information Service Provider |
 | ASPSP | Account Servicing Payments Services Providers |
 | AS | Authorization Server |
