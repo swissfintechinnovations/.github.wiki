@@ -23,7 +23,7 @@ We provide a sample example for reference purposes.
 - v1.4.1 - dd.mm.yy : bugfix
 - v1.4.0 - dd.mm.yy : first poc
 
-### Release v2.1.0
+### Release v2.2.0
 
 This is an example for a more detailed release note. This text can contain general information about the release.
 
@@ -33,7 +33,7 @@ Furthermore it is possible to include paragraphs.
 - feature xx introduced in PR yy
 
 
-### Release v2.1.0
+### Release v2.1.0 -- latest
 
 This is an example for a more detailed release note. This text can contain general information about the release.
 
@@ -41,7 +41,7 @@ This is an example for a more detailed release note. This text can contain gener
 - feature xx introduced in PR yy
 
 
-### Release v2.0.0 -- latest
+### Release v2.0.0
 
 - Release Notes Option 1: only bullet points
 
