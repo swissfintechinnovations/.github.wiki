@@ -23,27 +23,32 @@ We provide a sample example for reference purposes.
 - v1.4.1 - dd.mm.yy : bugfix
 - v1.4.0 - dd.mm.yy : first poc
 
-### Release v2.0.0
+### Release v2.1.0
 
-This is a sample description for the 2023 v1.5.0. It will be used to create the release notes for Release v1.5.0. Here will be added general information about the release or explanations for users.
+This is an example for a more detailed release note. This text can contain general information about the release.
 
-- added more examples to response codes
-- replaced description of response code 202 and 204
-- updated Readme: adding links to swaggerEditor
-- created Wikipage for SwaggerEditor
-- created Wikipage for Release Roadmap
+Furthermore it is possible to include paragraphs. 
 
-
-### Release v1.4.1 -- latest
-
-lkdfjngklgRÖ AGRPOKJEZR IOFGHadj.
-
-- bugfix
+- Release Notes Option 3: text with paragraphs and bullet points
+- feature xx introduced in PR yy
 
 
-### Release v1.4.0 -- depricated
+### Release v2.1.0
 
-- Add responses and examples
+This is an example for a more detailed release note. This text can contain general information about the release.
+
+- Release Notes Option 2: text and bullet points
+- feature xx introduced in PR yy
+
+
+### Release v2.0.0 -- latest
+
+- Release Notes Option 1: only bullet points
+
+
+### Release v1.0.0 -- depricated
+
+- this is an outdated release, marked as depricated. SFTI recommends to upgrade your API implementation. 
 
 
 ---
