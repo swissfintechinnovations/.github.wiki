@@ -37,21 +37,31 @@ Repository Role "write":
 | @peterbalazs-ubs                               | Peter Balazs      |
 
 # ca-card
-| User                                                                 | Repository role  |
-|:------                                                               |:-----------------|
-| Stream Lead Card (@swissfintechinnovations/stream-lead-card)         | maintain         |
+
+Repository Role "maintain":
+
+| Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+|:---------------------------------------------- |:----------------- |
+| @swissfintechinnovations/stream-lead-card      | Christian Gmehling|
 
 # ca-wealth
-| User                                                                 | Repository role  |
-|:------                                                               |:-----------------|
-| @Brusslii                                                            | write            |
-| David Leu (@dleu1)                                                   | write            |
-| Thomas Lusti (@TLusti)                                               | write            |
+
+Repository Role "write":
+
+| Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+|:---------------------------------------------- |:----------------- |
+| @Brusslii                                      | Sven Bruss        |
+| @dleu1                                         | David Leu         |
+| @TLusti                                        | Thomas Lusti      |
 
 # ca-pension
-| User                                                                 | Repository role  |
-|:------                                                               |:-----------------|
-| Stream Lead pension (@swissfintechinnovations/stream-lead-pension)   | maintain         |
+
+Repository Role "maintain":
+
+| Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+|:---------------------------------------------- |:----------------- |
+| @swissfintechinnovations/stream-lead-pension   | maintain         |
+
 | @JANB-from-elca                                                      | write            |
 
 
