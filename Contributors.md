@@ -6,7 +6,7 @@ Repository Role "maintain":
 
 | Name                                                                 | User  |
 |:------                                                               |:-----------------|
-| @swissfintechinnovations/stream-lead-payment)   | Sven Bielmann \n Raul Burguillo|
+| @swissfintechinnovations/stream-lead-payment)   | Sven Bielmann \p Raul Burguillo|
 
 
 | User                                                                 | Repository role  |
