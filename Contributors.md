@@ -6,7 +6,7 @@ Repository Role "maintain":
 
 | Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 |:---------------------------------------------- |:----------------- |
-| @swissfintechinnovations/stream-lead-payment   | Sven Bielmann <br> Raul Burguillo|
+| @swissfintechinnovations/stream-lead-payment   | Sven Bielmann <br> Raul Burguillo  <br> Dominik König |
 
 Repository Role "write":
 
@@ -22,7 +22,7 @@ Repository Role "maintain":
 
 | Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 |:---------------------------------------------- |:----------------- |
-| @swissfintechinnovations/stream-lead-mortgage  | Nikolaj Marwitz   |
+| @swissfintechinnovations/stream-lead-mortgage  | Nikolaj Marwitz <br> Dominik König |
 
 Repository Role "write":
 
@@ -42,7 +42,7 @@ Repository Role "maintain":
 
 | Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 |:---------------------------------------------- |:----------------- |
-| @swissfintechinnovations/stream-lead-card      | Christian Gmehling|
+| @swissfintechinnovations/stream-lead-card      | Christian Gmehling <br> Dominik König |
 
 # ca-wealth
 
