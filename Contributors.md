@@ -4,17 +4,17 @@ Further information about repository roles and permissions can be found at the [
 
 Repository Role "maintain":
 
-| Name                                                                 | User  |
+| Name                                                                 | User             |
 |:------                                                               |:-----------------|
 | @swissfintechinnovations/stream-lead-payment)   | Sven Bielmann <br> Raul Burguillo|
 
+Repository Role "write":
 
-| User                                                                 | Repository role  |
+| Name                                                                 | User             |
 |:------                                                               |:-----------------|
-| Stream Lead Payment (@swissfintechinnovations/stream-lead-payment)   | maintain         |
-| @rudiriegel                                                          | write            |
-| @simonmeyerm                                                         | write            |
-| @thomasBexio                                                         | write            |
+| @rudiriegel                                                          | Rudi Riegel      |
+| @simonmeyerm                                                         | Simon Meyer      |
+| @thomasBexio                                                         | Thomas Widmer    |
 
 # ca-mortgage
 | User                                                                 | Repository role  |
