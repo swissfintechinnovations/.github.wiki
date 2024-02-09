@@ -5,6 +5,7 @@ Further information about repository roles and permissions can be found at the [
 Repository Role "maintain":
 
 | Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User             |
+|:----------------------------------------------                       |:-----------------|
 | @swissfintechinnovations/stream-lead-payment   | Sven Bielmann <br> Raul Burguillo|
 
 Repository Role "write":
