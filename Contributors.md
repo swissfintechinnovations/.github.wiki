@@ -10,7 +10,7 @@ Repository Role "maintain":
 
 Repository Role "write":
 
-| Name                                                                 | User             |
+| Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User             |
 |:----------------------------------------------                       |:-----------------|
 | @rudiriegel                                                          | Rudi Riegel      |
 | @simonmeyerm                                                         | Simon Meyer      |
