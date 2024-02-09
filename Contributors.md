@@ -62,6 +62,10 @@ Repository Role "maintain":
 |:---------------------------------------------- |:----------------- |
 | @swissfintechinnovations/stream-lead-pension   | maintain         |
 
-| @JANB-from-elca                                                      | write            |
+Repository Role "write":
+
+| Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+|:---------------------------------------------- |:----------------- |
+| @JANB-from-elca                                | write            |
 
 
