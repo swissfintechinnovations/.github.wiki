@@ -5,7 +5,7 @@ Further information about repository roles and permissions can be found at the [
 Repository Role "maintain":
 
 | Name                                                                 | User             |
-| <div style="width:290px">property</div> | . | 
+| <div style="width:2900px">property</div> | . | 
 |:----------------------------------------------                              |:-----------------|
 | @swissfintechinnovations/stream-lead-payment   | Sven Bielmann <br> Raul Burguillo|
 
