@@ -5,28 +5,36 @@ Further information about repository roles and permissions can be found at the [
 Repository Role "maintain":
 
 | Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
-|:----------------------------------------------                       |:-----------------|
+|:---------------------------------------------- |:----------------- |
 | @swissfintechinnovations/stream-lead-payment   | Sven Bielmann <br> Raul Burguillo|
 
 Repository Role "write":
 
 | Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
-|:----------------------------------------------                       |:-----------------|
-| @rudiriegel                                                          | Rudi Riegel      |
-| @simonmeyerm                                                         | Simon Meyer      |
-| @thomasBexio                                                         | Thomas Widmer    |
+|:---------------------------------------------- |:----------------- |
+| @rudiriegel                                    | Rudi Riegel       |
+| @simonmeyerm                                   | Simon Meyer       |
+| @thomasBexio                                   | Thomas Widmer     |
 
 # ca-mortgage
-| User                                                                 | Repository role  |
-|:------                                                               |:-----------------|
-| Stream Lead Mortgage (@swissfintechinnovations/stream-lead-mortgage) | maintain         |
-| @brechbuehre                                                         | write            |
-| @celinevananraad                                                     | write            |
-| @jranalder                                                           | write            |
-| Oleg Kovalyov (@olegkovalov)                                         | write            |
-| @ospecker                                                            | write            |
-| Simon Baumgartner (@simonbbaumgartner)                               | write            |
-| @peterbalazs-ubs                                                     |                  |
+
+Repository Role "maintain":
+
+| Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+|:---------------------------------------------- |:----------------- |
+| @swissfintechinnovations/stream-lead-mortgage) | Nikolaj Marwitz   |
+
+Repository Role "write":
+
+| Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+|:---------------------------------------------- |:----------------- |
+| @brechbuehre                                   | Remo Brechbühl    |
+| @celinevananraad                               | Celine Vananraad  |
+| @jranalder                                     | Jürg Ranalder     |
+|  @olegkovalov                                  | Oleg Kovalyov     |
+| @ospecker                                      | Oliver Specker    |
+| @simonbbaumgartner                             | Simon Baumgartner |
+| @peterbalazs-ubs                               | Peter Balazs      |
 
 # ca-card
 | User                                                                 | Repository role  |
