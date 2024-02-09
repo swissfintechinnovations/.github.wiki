@@ -1,6 +1,14 @@
 Further information about repository roles and permissions can be found at the [official GitHub docu - Repository roles](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization).
 
 # ca-payment
+
+Repository Role "maintain":
+
+| Name                                                                 | User  |
+|:------                                                               |:-----------------|
+| @swissfintechinnovations/stream-lead-payment)   | Sven Bielmann \n Raul Burguillo|
+
+
 | User                                                                 | Repository role  |
 |:------                                                               |:-----------------|
 | Stream Lead Payment (@swissfintechinnovations/stream-lead-payment)   | maintain         |
