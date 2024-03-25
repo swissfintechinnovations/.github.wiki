@@ -5,7 +5,13 @@ The follow tasks are implemented so far. GitHub Actions are triggered when a Pul
 ## Yaml Lint
 We use `yamllint` as a linter for all yaml files in the Common API repos. The linter enforces to follow the [SFTI's Style Guides](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs). Please check the provided feedback from yamllint and fix all _Errors_ found.
  
-All SFTI repos are using the same yamllint configuration to ensure uniform style of all APIs. The configuration file is stored at `.github/.yamllint`.
+All SFTI repos are using the same yamllint configuration to ensure uniform style of all APIs. The configuration file is stored at [`.github/.yamllint`](https://github.com/swissfintechinnovations/.github/blob/main/.github/.yamllint).
+
+
+## OpenApi Lint
+We use `redocly` as a linter for all openapi specification files in the Common API repos. The linter enforces to follow the [SFTI's Naming convertions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions). Please check the provided feedback from openAPI lint workflow and fix all _Errors_ found.
+ 
+All SFTI repos are using the same redocly configuration to ensure uniform style of all APIs. The configuration file is stored at [`.github/redocly.yaml`](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.yaml).
 
 ## Release Pipeline
 
@@ -18,4 +24,7 @@ Note: only selected users can start this action successfully.
 The release workflow is structured as in the following schema. 
 
 ![release-workflow](https://github.com/swissfintechinnovations/.github/assets/116151702/7a3b966c-78e9-4feb-bcf6-c9c97e4a0f20)
+(Outdated, but action follows still similar workflow, see release.yaml file for further information.)
 
+## Update License
+There is a workflow to update the year in the license file every year. The workflow is triggered on the 1st of January by a cron job. 
