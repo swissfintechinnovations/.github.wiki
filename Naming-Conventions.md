@@ -48,20 +48,25 @@ paths:
   ...
 
 components:
+  # Reusable schemas (data models)
   schemas:
     ...
 
+  # Reusable path, query, header and cookie parameters
   parameters:
     ...
 
+  # Security scheme definitions
   securitySchemes:
     OAuth2:
       ...
     ...
 
+  # Reusable responses, such as 401 Unauthorized or 400 Bad Request
   responses:
     ...
 
+  # Reusable response headers
   headers:
     ...
 ```
