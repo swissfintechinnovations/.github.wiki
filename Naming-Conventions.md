@@ -271,14 +271,14 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 ##### Parameter
 - path-parameter: `xxx`  
   Path parameter name must be in camelCase format  
-  Path parameter name must be end with 'Id'  
+  Path parameter name must end with 'Id'  
   Path parameter reference must be named after `path_ + parameter name`  
   Path parameter must be present in endpoint path **
 - header-parameter: `xxx`  
   Header parameter name must be in Train-Case format  
   Custom header parameter name must start with 'X-' **  
   Header parameter reference must be in snake_case format  
-  Header parameter reference must be end with '\_in\_header'  
+  Header parameter reference must end with '\_in\_header'  
   Optional header parameter reference must start with 'optional\_'
 - query-parameter: `xxx`  
   Query parameter name must be in snake\_case format  
