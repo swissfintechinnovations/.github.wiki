@@ -13,7 +13,7 @@ This also includes acronyms: No uppercase for standard acronyms, even if it may 
 ## SFTI API Structure
 Every SFTI common API specification contains at least the following objects in the defined order. `...` indicates possible locations to extend the API specification. Each specification follows the provided structure:
 
-```
+```yaml
 openapi: Major.minor.bugfix
 info:
   version: Major.minor.bugfix
@@ -184,3 +184,64 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   Tags must have descriptions
 - tags-alphabetical: `error`  
   Tags in the top-level tags section must appear alphabetically
+
+
+## SFTI
+The SFTI ruleset ensures further alignment of SFTI specifications and enforces SFTI specific patterns in API specifications. Rules are aligned with best practices of ISO23029:2020. All rules are defined in the [redocly.js file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.yaml) and applied within the [redocly config file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.js).
+
+Rules flagged with `error` must be adhered to. Rules flagged with `warn` should be followed as closely as possible.  
+
+#### ISO 23029:2020: Web-service-based application programming interface (WAPI) in financial services
+- http-header:  
+  Fields should be written in Train-Case (e.g Accept-Encoding)  
+  Acronyms should be written in capital letters (e.g JSON) **  
+- query-parameters:  
+  Parameters in a query are written in snake_case(e.g data?user_id=12)
+- request-body:  
+  Keys in a request body are written in snake_case (e.g {"user_id": 123})
+- data-types:  
+  Datatypes named in UpperCamelCase (e.g CountryCode)
+
+- resource-type: *  <!-- path-segment-plural -->  
+  Names for resource types in plural (e.g users not user)
+- resource-id: **  
+  Every resource is uniquely identified (e.g users/123)
+
+- composition-of-uri: **  
+  URI must follow the composition: https://{host}/{service}/{version}/{resource_path}?{parameters}
+- attributes-and-search-criteria: **  
+  Put resource attributes and search criteria behind the ‘?’ (e.g ssis?currency=USD)
+- specifying-multiple-allowed-values-for-an-attribute: **  
+  Use a comma separated list of values after the attribute’s name (e.g country=Belgium,Germany)
+- modeling-OR-&-AND-filters: **  
+  Use & to indicate AND (e.g limit=25&offset=50)
+  Use | to indicate OR (e.g category=electronics|clothing)
+  Use the dot notation for subfields (e.g fields=address.city)
+- http-response-codes: * <!-- operation-2xx-response, operation-4xx-response -->  
+  HTTP status code 2xx when success
+  HTTP status code 4xx or 5xx when failure, body with error element
+- 4xx-response: *  <!-- operation-4xx-problem-details-rfc7807 -->  
+  Media type application/problem+json as specified in RFC7807  
+  `status`: HTTP status code RFC7231 
+  `type`: URI reference that identifies the type of problem  
+  `title`: Summary of problem type  
+  `detail`: Statement specific to this occurrence of the problem  
+  `instance`: URI reference that identifies the specific occurrence of the problem  
+- pagination-request: **  
+  limit to set the maximum number of objects to be returned, offset to specify the starting object of the page (e.g orders?limit=25&offset=50)
+- pagination-answers: **  
+  Page header in the response body  
+  `total count`: Total number of objects available  
+  `offset`: Starting object of the page  
+  `count`: Number of object as specified in the limit  
+- news-subscription: **  
+  User agent and push service communicate via predefined JSON objects  
+  `type`: Operation of the push service  
+  `topic`: Topic of the push subscription  
+
+
+#### SFTI
+
+\* already enforced by redocly predefined rules  
+** not technically enforced
+
