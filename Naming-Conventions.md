@@ -196,7 +196,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 - http-header: `*`  <!-- sfti/header-parameter -->  
   Fields should be written in Train-Case (e.g Accept-Encoding)  
   Acronyms should be written in capital letters (e.g JSON) **
-- query-parameters: `xxx`  
+- query-parameter: `*` <!-- sfti/query-parameter -->    
   Parameters in a query are written in snake_case (e.g data?user_id=12)
 - request-body-keys: `xxx`  
   Keys in a request body are written in snake_case (e.g {"user_id": 123})
