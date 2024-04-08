@@ -275,6 +275,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   Path parameter reference must be named after 'path\_' and parameter name
 - header-parameter: `xxx`  
   Header parameter name must be in Train-Case format  
+  Custom header parameter name must start with 'X-' **  
   Header parameter reference must be in snake_case format  
   Header parameter reference must be end with '\_in\_header'  
   Optional header parameter reference must start with 'optional\_'
