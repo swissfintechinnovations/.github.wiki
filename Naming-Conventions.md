@@ -242,7 +242,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   `topic`: Topic of the push subscription
 
 #### SFTI
-##### Structure, Order and required objects
+##### Structure, Order and Required Objects
 - root-object-order: `xxx`  
   All objects are defined according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure)  
   All object are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure)
