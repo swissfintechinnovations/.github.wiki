@@ -272,7 +272,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 - path-parameter: `xxx`  
   Path parameter name must be in camelCase format  
   Path parameter name must be end with 'Id'  
-  Path parameter reference must be named after 'path\_' and parameter name  
+  Path parameter reference must be named after `path_ + parameter name`  
   Path parameter must be present in endpoint path **
 - header-parameter: `xxx`  
   Header parameter name must be in Train-Case format  
