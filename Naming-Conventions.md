@@ -192,21 +192,22 @@ The SFTI ruleset ensures further alignment of SFTI specifications and enforces S
 Rules flagged with `error` must be adhered to. Rules flagged with `warn` should be followed as closely as possible.  
 
 #### ISO 23029:2020: Web-service-based application programming interface (WAPI) in financial services
-- http-header:  
+##### 6 Naming conventions
+- http-header: `*`  <!-- sfti/header-parameter -->  
   Fields should be written in Train-Case (e.g Accept-Encoding)  
-  Acronyms should be written in capital letters (e.g JSON) **  
-- query-parameters:  
-  Parameters in a query are written in snake_case(e.g data?user_id=12)
-- request-body:  
+  Acronyms should be written in capital letters (e.g JSON) **
+- query-parameters: `xxx`  
+  Parameters in a query are written in snake_case (e.g data?user_id=12)
+- request-body-keys: `xxx`  
   Keys in a request body are written in snake_case (e.g {"user_id": 123})
-- data-types:  
+- data-types: `xxx`  
   Datatypes named in UpperCamelCase (e.g CountryCode)
-
-- resource-type: *  <!-- path-segment-plural -->  
+##### 7 Resource path 
+- resource-type: `*`  <!-- path-segment-plural -->  
   Names for resource types in plural (e.g users not user)
 - resource-id: **  
   Every resource is uniquely identified (e.g users/123)
-
+##### 8 WAPI styles 
 - composition-of-uri: **  
   URI must follow the composition: https://{host}/{service}/{version}/{resource_path}?{parameters}
 - attributes-and-search-criteria: **  
@@ -217,31 +218,73 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   Use & to indicate AND (e.g limit=25&offset=50)
   Use | to indicate OR (e.g category=electronics|clothing)
   Use the dot notation for subfields (e.g fields=address.city)
-- http-response-codes: * <!-- operation-2xx-response, operation-4xx-response -->  
+- http-response-codes: `*` <!-- operation-2xx-response, operation-4xx-response -->  
   HTTP status code 2xx when success
   HTTP status code 4xx or 5xx when failure, body with error element
-- 4xx-response: *  <!-- operation-4xx-problem-details-rfc7807 -->  
+  For more details on 
+- 4xx-response: `*`  <!-- operation-4xx-problem-details-rfc7807 -->  
   Media type application/problem+json as specified in RFC7807  
   `status`: HTTP status code RFC7231 
   `type`: URI reference that identifies the type of problem  
   `title`: Summary of problem type  
   `detail`: Statement specific to this occurrence of the problem  
-  `instance`: URI reference that identifies the specific occurrence of the problem  
+  `instance`: URI reference that identifies the specific occurrence of the problem
 - pagination-request: **  
   limit to set the maximum number of objects to be returned, offset to specify the starting object of the page (e.g orders?limit=25&offset=50)
 - pagination-answers: **  
   Page header in the response body  
   `total count`: Total number of objects available  
   `offset`: Starting object of the page  
-  `count`: Number of object as specified in the limit  
+  `count`: Number of object as specified in the limit
 - news-subscription: **  
   User agent and push service communicate via predefined JSON objects  
   `type`: Operation of the push service  
-  `topic`: Topic of the push subscription  
-
+  `topic`: Topic of the push subscription
 
 #### SFTI
+##### Structure, Order and required objects
+- root-object-order: `xxx`  
+  All objects are defined according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure)  
+  All object are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure)
+- openapi-version: `xxx`  
+  Use openAPI version defined in [redocly config file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.js)
+- info-content: `xxx`  
+  Version must follow [Semantic Versioning 2.0.0](https://semver.org/) schema (M.m.b)   
+  License must be Apache 2.0 and referenced by url `http://www.apache.org/licenses/LICENSE-2.0.html`
+- externaldocs: `xxx`  
+  `externalDocs` description must be: _Find out more about SFTI API specifications._
+  URL must be `https://www.common-api.ch`
+- basepath: `xxx`  
+  `basePath` must be aligned with Major version of API specification and must end with '/v[Major version]'
+- component-order: `xxx`  
+  Components are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure): schemas, parameters, securitySchemes, responses, headers
+##### Description 
+- info-description: `xxx`  
+  Info object must have a description field  
+  Description must end with a full stop
+- tag-description: `xxx`  
+  Every tag object must have a description field  
+  Description must end with a full stop
+- parameter-description: `xxx`  
+  Every parameter object must have a description field  
+  Description must end with a full stop
+##### Parameter
+- path-parameter: `xxx`  
+  Path parameter name must be in camelCase format  
+  Path parameter name must be end with 'Id'  
+  Path parameter reference must be named after 'path\_' and parameter name
+- header-parameter: `xxx`  
+  Header parameter name must be in Train-Case format  
+  Header parameter reference must be in snake_case format  
+  Header parameter reference must be end with '\_in\_header'  
+  Optional header parameter reference must start with 'optional\_'
+- query-parameter: `xxx`  
+  Query parameter name must be in snake\_case format  
+  Query parameter reference must be in snake\_case format
 
-\* already enforced by redocly predefined rules  
-** not technically enforced
 
+
+
+---
+> `*` already enforced by redocly predefined rules  
+> ** not technically enforced 
