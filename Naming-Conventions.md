@@ -247,7 +247,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   All objects are defined according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure)  
   All object are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure)
 - openapi-version: `xxx`  
-  Use openAPI version defined in [redocly config file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.js)
+  Use openAPI version defined in [redocly config file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.yaml)
 - info-content: `xxx`  
   Version must follow [Semantic Versioning 2.0.0](https://semver.org/) schema (M.m.b)   
   License must be Apache 2.0 and referenced by url `http://www.apache.org/licenses/LICENSE-2.0.html`
