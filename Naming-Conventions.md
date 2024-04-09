@@ -187,7 +187,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 
 
 ## SFTI
-The SFTI ruleset ensures further alignment of SFTI specifications and enforces SFTI specific patterns in API specifications. Rules are aligned with best practices of ISO23029:2020. All rules are defined in the [redocly.js file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.yaml) and applied within the [redocly config file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.js).
+The SFTI ruleset ensures further alignment of SFTI specifications and enforces SFTI specific patterns in API specifications. Rules are aligned with best practices of ISO23029:2020. All rules are defined in the [.github/redocly folder](https://github.com/swissfintechinnovations/.github/tree/main/.github/redocly/) and applied within the [redocly config file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.yaml).
 
 Rules flagged with `error` must be adhered to. Rules flagged with `warn` should be followed as closely as possible.  
 
