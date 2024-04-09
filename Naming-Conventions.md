@@ -276,7 +276,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   Path parameter must be present in endpoint path **
 - header-parameter: `xxx`  
   Header parameter name must be in Train-Case format  
-  Custom header parameter name must start with 'X-' **  
+  According to (RFC 6648)[https://datatracker.ietf.org/doc/html/rfc6648] custom header parameter name should not start with a specific pattern, like the widely used 'X-' prefix **  
   Header parameter reference must be in snake_case format  
   Header parameter reference must end with '\_in\_header'  
   Optional header parameter reference must start with 'optional\_'
