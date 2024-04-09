@@ -201,7 +201,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 - request-body-keys: `xxx`  
   Keys in a request body are written in snake_case (e.g {"user_id": 123})
 - data-types: `xxx`  
-  Datatypes named in UpperCamelCase (e.g CountryCode)
+  Datatypes (i.e. schemas) named in UpperCamelCase (e.g CountryCode)
 ##### 7 Resource path 
 - resource-type: `*`  <!-- path-segment-plural -->  
   Names for resource types in plural (e.g users not user)
