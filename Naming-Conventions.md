@@ -258,6 +258,8 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   `basePath` must be aligned with Major version of API specification and must end with '/v[Major version]'
 - component-order: `xxx`  
   Components are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure): schemas, parameters, securitySchemes, responses, headers
+- parameter-name-order: `xxx`  
+  Parameters are ordered by their type: `in: path -> query -> header -> cookie`.
 ##### Description 
 - info-description: `xxx`  
   Info object must have a description field  
