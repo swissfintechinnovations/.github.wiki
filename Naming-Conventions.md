@@ -189,6 +189,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 ## SFTI
 The SFTI ruleset ensures further alignment of SFTI specifications and enforces SFTI specific patterns in API specifications. Rules are aligned with best practices of ISO23029:2020. All rules are defined in the [.github/redocly folder](https://github.com/swissfintechinnovations/.github/tree/main/.github/redocly/) and applied within the [redocly config file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.yaml).
 
+__Please pay special attention to the ** rules because these rules are not technically enforced and must therefore be adhered to by the contributors.__
 Rules flagged with `error` must be adhered to. Rules flagged with `warn` should be followed as closely as possible.  
 
 #### ISO 23029:2020: Web-service-based application programming interface (WAPI) in financial services
@@ -200,7 +201,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   Parameters in a query are written in snake_case (e.g data?user_id=12)
 - request-body-keys: `xxx`  
   Keys in a request body are written in snake_case (e.g {"user_id": 123})
-- data-types: `xxx`  
+- data-types: `error`  
   Datatypes (i.e. schemas) named in UpperCamelCase (e.g CountryCode)
 ##### 7 Resource path 
 - resource-type: `*`  <!-- path-segment-plural -->  
@@ -243,46 +244,51 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 
 #### SFTI
 ##### Structure, Order and Required Objects
-- root-object-order: `xxx`  
+- root-object-order: `error`  
   All objects are defined according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure)  
   All object are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure)
-- openapi-version: `xxx`  
+- openapi-version: `error`  
   Use openAPI version defined in [redocly config file](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.yaml)
-- info-content: `xxx`  
+- info-content: `error`  
   Version must follow [Semantic Versioning 2.0.0](https://semver.org/) schema (M.m.b)   
   License must be Apache 2.0 and referenced by url `http://www.apache.org/licenses/LICENSE-2.0.html`
-- externaldocs: `xxx`  
-  `externalDocs` description must be: _Find out more about SFTI API specifications._
-  URL must be `https://www.common-api.ch`
-- basepath: `xxx`  
+- externaldocs: `error`  
+  externalDocs description and url must be defined  
+  For SFTI Specs: `externalDocs` description must be: _Find out more about SFTI API specifications._
+  URL must be `https://www.common-api.ch` **
+- basepath: `error`  
   `basePath` must be aligned with Major version of API specification and must end with '/v[Major version]'
-- component-order: `xxx`  
+- component-order: `error`  
   Components are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure): schemas, parameters, securitySchemes, responses, headers
-- parameter-name-order: `xxx`  
-  Parameters are ordered by their type: `in: path -> query -> header -> cookie`.
+- parameter-name-order: `error`  
+  Parameters are ordered by their type: `in: path -> query -> header -> cookie`
+- parameter-object-order: `error`  
+  Parameters contain values in the following order: `in -> name -> required (optional) -> schema -> description -> other values (optional)`
+- use-ref-when-used-multiple-times: `warn` **  
+  Objects used multiple times within the same SFTI specification should defined as references
 ##### Description 
-- info-description: `xxx`  
+- info-description: `error`  
   Info object must have a description field  
   Description must end with a full stop
-- tag-description: `xxx`  
+- tag-description: `error`  
   Every tag object must have a description field  
   Description must end with a full stop
-- parameter-description: `xxx`  
+- parameter-description: `error`  
   Every parameter object must have a description field  
   Description must end with a full stop
 ##### Parameter
-- path-parameter: `xxx`  
+- path-parameter: `error`  
   Path parameter name must be in camelCase format  
   Path parameter name must end with 'Id'  
   Path parameter reference must be named after `path_ + parameter name`  
   Path parameter must be present in endpoint path **
-- header-parameter: `xxx`  
+- header-parameter: `error`  
   Header parameter name must be in Train-Case format  
-  According to (RFC 6648)[https://datatracker.ietf.org/doc/html/rfc6648] custom header parameter name should not start with a specific pattern, like the widely used 'X-' prefix **  
+  According to [RFC 6648](https://datatracker.ietf.org/doc/html/rfc6648) custom header parameter name should not start with a specific pattern, like the widely used 'X-' prefix **  
   Header parameter reference must be in snake_case format  
   Header parameter reference must end with '\_in\_header'  
   Optional header parameter reference must start with 'optional\_'
-- query-parameter: `xxx`  
+- query-parameter: `error`  
   Query parameter name must be in snake\_case format  
   Query parameter reference must be in snake\_case format
 
@@ -290,5 +296,5 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 
 
 ---
-> `*` already enforced by redocly predefined rules  
-> ** not technically enforced 
+> `*` already enforced by redocly predefined or SFTI rules  
+>  ** not technically enforced 
