@@ -199,7 +199,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   Acronyms should be written in capital letters (e.g JSON) **
 - query-parameter: `*` <!-- sfti/query-parameter -->    
   Parameters in a query are written in snake_case (e.g data?user_id=12)
-- request-body-keys: `xxx`  
+- request-body-keys: **  
   Keys in a request body are written in snake_case (e.g {"user_id": 123})
 - data-types: `error`  
   Datatypes (i.e. schemas) named in UpperCamelCase (e.g CountryCode)
