@@ -30,8 +30,6 @@ externalDocs:
   description: Find out more about SFTI API specifications.
   url: https://www.common-api.ch
 
-basePath: ...
-
 tags:
   - name: string
     description: string.
