@@ -256,8 +256,6 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   externalDocs description and url must be defined  
   For SFTI Specs: `externalDocs` description must be: _Find out more about SFTI API specifications._
   URL must be `https://www.common-api.ch` **
-- basepath: `error`  
-  `basePath` must be aligned with Major version of API specification and must end with '/v[Major version]'
 - component-order: `error`  
   Components are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure): schemas, parameters, securitySchemes, responses, headers
 - parameter-name-order: `error`  
