@@ -1,15 +1,3 @@
-> [!IMPORTANT]
-> DRAFT: This Wiki page is constantly being expanded
----
-
-The body parameters in JSON encoding are defined in lowerCamelCase syntax.
-
-This also includes acronyms: No uppercase for standard acronyms, even if it may be less readable (e.g. the abbreviation for the International Bank Account Number, which is named iban here).
-
-**_Remark: Naming shall be in accordance with TBG (The Berlin Group) conventions._**
-
----
-
 ## SFTI API Structure
 Every SFTI common API specification contains at least the following objects in the defined order. `...` indicates possible locations to extend the API specification. Each specification follows the provided structure:
 
@@ -272,7 +260,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 - parameter-description: `error`  
   Every parameter object must have a description field  
   Description must end with a full stop
-- schema-description: `warn`  
+- schema-description: `error`  
   Every schema and property object must have a description field  
   Description must end with a full stop
 ##### Parameter
