@@ -272,6 +272,9 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
 - parameter-description: `error`  
   Every parameter object must have a description field  
   Description must end with a full stop
+- schema-description: `warn`  
+  Every schema and property object must have a description field  
+  Description must end with a full stop
 ##### Parameter
 - path-parameter: `error`  
   Path parameter name must be in camelCase format  
