@@ -168,7 +168,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   Tags can only be used if they are defined at the top level
 - tag-description: `warn`  
   Tags must have descriptions
-- tags-alphabetical: `error`  
+- tags-alphabetical: `off`  
   Tags in the top-level tags section must appear alphabetically
 
 
