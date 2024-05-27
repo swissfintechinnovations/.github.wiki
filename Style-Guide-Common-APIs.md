@@ -93,13 +93,13 @@ From now on, we highly suggest implementing an order of fields. That means all f
 parameters:
   - in: path
     name: exampleParameter
+    required: true
     schema:
       type: data type
       minimum: min
       maximum: max
       pattern: '[A-Za-z]{0-9}'
       default: default value
-    required: true
     example: this parameter looks like this 
     description: path parameter
 ```
@@ -137,9 +137,9 @@ paths:
     parameters:
       - in: path
         name: exampleParameter
+        required: true
         schema:
           type: string
-        required: true
         example: this parameter looks like this 
         description: path parameter
       - in: query
