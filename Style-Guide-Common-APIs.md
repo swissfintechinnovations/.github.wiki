@@ -114,7 +114,7 @@ info:
   version: 1.0.0
   title: Example API
   description:
-    This API deserves as an example where you find all rules from the guide applied
+    This API deserves as an example where you find all rules from the guide applied.
   contact:
     email: max@muster.ch
   license:
@@ -131,7 +131,7 @@ paths:
 /example-case/{exampleParameter}:
   get:
     summary: Brief summary of this endpoint
-    description: More detailed description what happens here, e.g. purpose, how to use, required parameter
+    description: More detailed description what happens here, e.g. purpose, how to use, required parameter.
     tags:
       - Example Tag
     parameters:
@@ -153,7 +153,7 @@ paths:
             - en
           default: en
         example: fr
-        description: Language of the example API
+        description: Language of the example API.
       - $ref: '#/components/parameters/example'
     responses:
         '200':
@@ -162,7 +162,7 @@ paths:
                 Example-Header:
                 schema:
                     type: string
-                description: Example header set in response
+                description: Example header set in response.
             content:
                 application/json:
                 $ref: '#/ref/to/not-existing/json/reference-object'
