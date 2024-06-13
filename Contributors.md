@@ -75,7 +75,7 @@ Repository Role `maintain`:
 
 | Account &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | User &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 |:---------------------------------------------- |:----------------- |
-| @swissfintechinnovations/stream-lead-security  | Michael Schläpfer <br> Dominik König |
+| @swissfintechinnovations/stream-lead-security  | Michael Schläpfer <br> Dominik König <br> Michael Brandmaier |
 
 Repository Role `write`:
 
