@@ -180,7 +180,8 @@ components:
         maximum: 20
         default: 3
       example: 10
-      description: 'Global example parameter (SCOPE: Ex). Note, use quotes here due to the colon.'
+      description: >
+        Global example parameter (SCOPE: Ex). Note, use quotes here due to the colon.
 
 
 ```
