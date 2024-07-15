@@ -32,7 +32,7 @@ Please keep warnings at a minimum and ignore them only if its reasonable. Be awa
   Indentions are considers to be 2 spaces long and have to be consistent in the number of indents. Multi-line strings must also be indented as the first line.
 - Key-duplicates  
   No key duplicates are allowed.
-- line-length
+- Line-length  
 Use this rule to set a limit to lines length.
 - New-line-at-end-of-file  
   At the end of the file there must be exactly one new-line following the POSIX standard.
