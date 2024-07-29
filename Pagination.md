@@ -2,8 +2,10 @@ Currently, offset-based pagination is still often used and is also mentioned, fo
 However, cursor-based pagination is often more suitable, e.g. in case of rapidly changing data.
 Common API uses pagination where it makes sense (large return lists). Depending on the specific situation, offset- or cursor-based pagination.
 
-## Offset-based pagination
+Pagination is usually used if result list is larger than 25-50 entries. Depending on further restrictions like object size or middle ware restrictions pagination can considered earlier. If pagination is used, the **sorting criteria has to be clearly documented**. 
 
+## Offset-based pagination
+The pagination consists of 3 parts. Firstly, the use of the limit and offset parameters and the pagination attribute in the response of the endpoint definition. Secondly, the definition of the parameters, where limit defines the maximum number of entries returned and offset the number of entries to skip before returning the entries. And thirdly, the response attribute, where references to several important pages (links) are returned. The response of queries can be used to easily navigate to the next (previous, ...) result set.
 ```yaml
 paths:
   /endpoint:
@@ -36,32 +38,27 @@ components:
           type: string
           format: uri
           description: Link to the current result set.
-          examples:
-            - /spec/api/v1/products?offset=75&limit=25
+          example: /spec/api/v1/products?offset=75&limit=25
         first:
           type: string
           format: uri
           description: Link to the first result set.
-          examples:
-            - /spec/api/v1/products?offset=0&limit=25
+          example: /spec/api/v1/products?offset=0&limit=25
         previous:
           type: string
           format: uri
           description: Link to the previous result set.
-          examples:
-            - /spec/api/v1/products?offset=50&limit=25
+          example: /spec/api/v1/products?offset=50&limit=25
         next:
           type: string
           format: uri
           description: Link to the next result set.
-          examples:
-            - /spec/api/v1/products?offset=100&limit=25
+          example: /spec/api/v1/products?offset=100&limit=25
         last:
           type: string
           format: uri
           description: Link to the last result set.
-          examples:
-            - /spec/api/v1/products?offset=150&limit=25
+          example: /spec/api/v1/products?offset=150&limit=25
 
   parameters:
     ...
@@ -86,35 +83,66 @@ components:
         minimum: 0
         example: 25
       description: Optional parameter for pagination. The number of items to skip before starting to collect the result set.
-
-  
 ```
 
-To support **offset pagination**:
-```
-  offset: 
-      name: offset
-      in: query
-      description: Optional parameter for pagination. The number of items to skip before starting to collect the result set.
-      required: false
-      schema:
-        type: integer
-        format: int32
-        minimum: 0
-    limit: 
-      name: limit
-      in: query
-      description: Optional parameter for pagination. Maximum number of entries to be returned.
-      required: false
-      schema:
-        type: integer
-        format: int32
-        minimum: 1
-```
+## Cursor-based pagination
 
-To support **cursor** (id-based) **pagination**:
-```
-  cursor:
+```yaml
+paths:
+  /endpoint:
+    get:
+      ...
+      parameters:
+        ...
+        - $ref: '#/components/parameters/cursor'
+      responses:
+        '200':
+          ...
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ...
+                  pagination:
+                    $ref: '#/components/schemas/LinksPagination'
+
+components:
+  schemas:
+    ...
+    LinksPagination:
+      description: Cursor returned in the answer of an API call.
+      type: object
+      properties:
+        self:
+          type: string
+          format: uri
+          description: Cursor to the current result set.
+          example: /spec/api/v1/products?cursor=cursorIDjkl
+        first:
+          type: string
+          format: uri
+          description: Cursor to the first result set.
+          example: /spec/api/v1/products?cursor=cursorIDabc
+        previous:
+          type: string
+          format: uri
+          description: Cursor to the previous result set.
+          example: /spec/api/v1/products?cursor=cursorIDghi
+        next:
+          type: string
+          format: uri
+          description: Cursor to the next result set.
+          example: /spec/api/v1/products?cursor=cursorIDmno
+        last:
+          type: string
+          format: uri
+          description: Cursor to the last result set.
+          example: /spec/api/v1/products?cursor=cursorIDxyz
+
+  parameters:
+    ...
+    cursor:
       name: cursor
       in: query
       description: Optional parameter for pagination. An opaque string value used for pagination.
@@ -123,37 +151,6 @@ To support **cursor** (id-based) **pagination**:
         type: string
         example: cursorIDxyz
 ```
-A _links section has to be added for cursor pagination and can be added for offset pagination to the response of queries to easily navigate to the next (previous, ...) result set:
-```
-  Links:
-      description: Links (or cursors) returned in the answer of an API call
-      type: object
-      properties:
-        self:
-          type: string
-          description: Link / cursor to the current result set (based on the submitted pagination approach)
-          example: /payment-app/api/v1/accounts/accountIDXY/transactions?offset=75&limit=25
-        first:
-          type: string
-          description: Link / cursor to the first result set (based on the submitted pagination approach)
-          example: /payment-app/api/v1/accounts/accountIDXY/transactions?offset=0&limit=25
-        previous:
-          type: string
-          description: Link / cursor to the previous result set (based on the submitted pagination approach)
-          example: /payment-app/api/v1/accounts/accountIDXY/transactions?offset=50&limit=25          
-        next:
-          type: string
-          description: Link / cursor to the next result set (based on the submitted pagination approach)
-          example: /payment-app/api/v1/accounts/accountIDXY/transactions?offset=100&limit=25          
-        last:
-          type: string 
-          description: Link / cursor to the last result set (based on the submitted pagination approach)
-          example: /payment-app/api/v1/accounts/accountIDXY/transactions?offset=150&limit=25
-```
 
-### Remarks
-- Usually used if result list is larger than e.g. 25/50 (depending on object size, middle ware restrictions, ...)
-- If used, the **sorting criteria has to be clearly documented**. Sometimes it could make sense to let them choose the sorting criteria.
-
-## Miscellaneous
+### Miscellaneous
 - don't use _links parameter to avoid confusion with json+hal content type
