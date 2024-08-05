@@ -1,6 +1,8 @@
 Currently, offset-based pagination is still often used and is also mentioned, for example, in ISO Standard 23029 ([SFTI wiki](https://github.com/swissfintechinnovations/.github/wiki/Best-Practices-ISO-23029)).
 However, cursor-based pagination is often more suitable, e.g. in case of rapidly changing data.
-Common API uses pagination where it makes sense (large return lists). Depending on the specific situation, offset- or cursor-based pagination.
+**Common API Specs in general provide the possibility of pagination as soon as there is a list of objects expected as a response.**
+The Specification indicates in the description of the endpoints on which objects the pagination is done.
+Depending on the specific situation Common API uses offset- or cursor-based pagination.
 
 Pagination is usually used if result list is larger than 25-50 entries. Depending on further restrictions like object size or middle ware restrictions pagination can considered earlier. If pagination is used, the **sorting criteria has to be clearly documented**. 
 
