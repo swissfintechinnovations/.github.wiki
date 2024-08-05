@@ -94,6 +94,7 @@ paths:
       ...
       parameters:
         ...
+        - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/cursor'
       responses:
         '200':
@@ -142,6 +143,17 @@ components:
 
   parameters:
     ...
+    limit:
+      in: query
+      name: limit
+      required: false
+      schema:
+        type: integer
+        format: int32
+        minimum: 1
+        example: 25
+      description: Optional parameter for pagination. Maximum number of entries to be returned.
+
     cursor:
       name: cursor
       in: query
