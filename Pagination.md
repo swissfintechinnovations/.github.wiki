@@ -6,10 +6,6 @@ The API specification indicates in the description of the endpoints on which obj
 
 Pagination is usually used if result list is larger than 25-50 entries. Depending on further restrictions like object size or middle ware restrictions pagination can considered earlier. If pagination is used, the **sorting criteria has to be clearly documented**.
 
-## Offset-based pagination
-The pagination consists of 3 parts. Firstly, the use of the limit and offset parameters and the pagination attribute in the response of the endpoint definition. Secondly, the definition of the parameters, where limit defines the maximum number of entries returned and offset the number of entries to skip before returning the entries. And thirdly, the response attribute, where references to several important pages (links) are returned. The response of queries can be used to easily navigate to the next (previous, ...) result set.
-
-
 ## Cursor-based pagination
 To use cursor-based pagination, the request must be enriched with two parameters which define the pagination properties. First, the `limit` parameter, which defines the number of returned objects. And second, the `cursor` value, which determines the first item to return.  
 The paginated response contains a `nextCursor` parameter to indicate the first item on the next page.
@@ -40,7 +36,7 @@ The client (API exposing party) MAY choose to limit the maximum of items returne
 has to be communicated to the consumer.
 If the consumer sends a request with `limit` that exceeds the limit value, an error `400 - Bad request` should be returned,
 
-
+### OAS Specification Cursor-based pagination
 ```yaml
 paths:
   /endpoint:
@@ -48,55 +44,43 @@ paths:
       ...
       parameters:
         ...
-        - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/cursor'
+        - $ref: '#/components/parameters/limit'
       responses:
         '200':
           ...
+          headers:
+            ...
+            X-Next-Cursor:
+              $ref: '#/components/headers/X-Next-Cursor'
           content:
             application/json:
               schema:
                 type: object
+                required:
+                  - [items]
                 properties:
+                  [items]:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/[Item]'
                   ...
-                  pagination:
-                    $ref: '#/components/schemas/LinksPagination'
 
 components:
   schemas:
     ...
-    LinksPagination:
-      description: Cursor returned in the answer of an API call.
-      type: object
-      properties:
-        self:
-          type: string
-          format: uri
-          description: Cursor to the current result set.
-          example: /spec/api/v1/products?cursor=cursorIDjkl
-        first:
-          type: string
-          format: uri
-          description: Cursor to the first result set.
-          example: /spec/api/v1/products?cursor=cursorIDabc
-        previous:
-          type: string
-          format: uri
-          description: Cursor to the previous result set.
-          example: /spec/api/v1/products?cursor=cursorIDghi
-        next:
-          type: string
-          format: uri
-          description: Cursor to the next result set.
-          example: /spec/api/v1/products?cursor=cursorIDmno
-        last:
-          type: string
-          format: uri
-          description: Cursor to the last result set.
-          example: /spec/api/v1/products?cursor=cursorIDxyz
 
   parameters:
     ...
+    cursor:
+      name: cursor
+      in: query
+      description: Optional parameter for pagination. An opaque string value used for pagination.
+      required: false
+      schema:
+        type: string
+        example: cursorIDxyz
+
     limit:
       in: query
       name: limit
@@ -108,15 +92,16 @@ components:
         example: 25
       description: Optional parameter for pagination. Maximum number of entries to be returned.
 
-    cursor:
-      name: cursor
-      in: query
-      description: Optional parameter for pagination. An opaque string value used for pagination.
-      required: false
+  headers:
+    ...
+    X-Next-Cursor:
+      description: An opaque string value, or an empty string if there are no more results.
       schema:
         type: string
         example: cursorIDxyz
 ```
+Remark: Variables enclosed with [ ] must be named individually in the context.
+
 ## Cursor-based vs. Offset-based Pagination
 ![image](https://github.com/user-attachments/assets/190024d1-2447-494c-b2c9-3d984fd85454)
 The SFTI decision to use cursor-based pagination is evaluated the following points (also see table above). The focus is set on the most practicable topics of consistency and performance.
