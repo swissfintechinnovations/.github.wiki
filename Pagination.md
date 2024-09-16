@@ -73,13 +73,13 @@ components:
   parameters:
     ...
     cursor:
-      name: cursor
       in: query
-      description: Optional parameter for pagination. An opaque string value used for pagination.
+      name: cursor
       required: false
       schema:
         type: string
         example: cursorIDxyz
+      description: Optional parameter for pagination. An opaque string value used for pagination.
 
     limit:
       in: query
