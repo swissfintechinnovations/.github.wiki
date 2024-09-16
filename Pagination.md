@@ -63,7 +63,7 @@ paths:
                   [objects]:
                     type: array
                     items:
-                      $ref: '#/components/schemas/[Item]'
+                      $ref: '#/components/schemas/[Object]'
                   ...
 
 components:
