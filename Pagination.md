@@ -58,9 +58,9 @@ paths:
               schema:
                 type: object
                 required:
-                  - [items]
+                  - [objects]
                 properties:
-                  [items]:
+                  [objects]:
                     type: array
                     items:
                       $ref: '#/components/schemas/[Item]'
