@@ -28,3 +28,51 @@ The release workflow is structured as in the following schema.
 
 ## Update License
 There is a workflow to update the year in the license file every year. The workflow is triggered on the 1st of January by a cron job. 
+
+## Overview
+```
+swissfintechinnovations/.github (6):
+    - reusable-release-workflow.yaml: Release workflow
+    - reusable-license-update-workflow.yaml: Update license workflow
+    - reusable-lint-openapi-workflow.yaml: OpenAPI lint workflow
+    - reusable-lint-yaml-workflow.yaml: Yaml lint workflow
+    - reusable-swagger-validate-workflow.yaml: Swagger Validator
+    - reusable-bundle-workflow.yaml: Bundle workflow
+swissfintechinnovations/ca-payment (5):
+    - license-update.yaml: SFTI Update License
+    - lint-openapi.yaml: SFTI Lint Specifications: OpenAPI Compliance
+    - lint-yaml.yaml: SFTI Lint Specifications: Yaml Compliance
+    - release.yaml: SFTI Release
+    - swagger-validator.yaml: SFTI Validate Swagger
+swissfintechinnovations/ca-mortgage (5):
+    - license-update.yaml: SFTI Update License
+    - lint-openapi.yaml: SFTI Lint Specifications: OpenAPI Compliance
+    - lint-yaml.yaml: SFTI Lint Specifications: Yaml Compliance
+    - release.yaml: SFTI Release
+    - swagger-validator.yaml: SFTI Validate Swagger
+swissfintechinnovations/ca-card (6):
+    - bundle-spec.yaml: SFTI Bundle API specification
+    - license-update.yaml: SFTI Update License
+    - lint-openapi.yaml: SFTI Lint Specifications: OpenAPI Compliance
+    - lint-yaml.yaml: SFTI Lint Specifications: Yaml Compliance
+    - pr.yaml: SFTI Lint PRs
+    - release.yaml: SFTI Release
+swissfintechinnovations/ca-wealth (5):
+    - license-update.yaml: SFTI Update License
+    - lint-openapi.yaml: SFTI Lint Specifications: OpenAPI Compliance
+    - lint-yaml.yaml: SFTI Lint Specifications: Yaml Compliance
+    - release.yaml: SFTI Release
+    - swagger-validator.yaml: SFTI Validate Swagger
+swissfintechinnovations/ca-pension (4):
+    - license-update.yaml: SFTI Update License
+    - lint-openapi.yaml: SFTI Lint Specifications: OpenAPI Compliance
+    - lint-yaml.yaml: SFTI Lint Specifications: Yaml Compliance
+    - release.yaml: SFTI Release
+swissfintechinnovations/ca-shared (4):
+    - license-update.yaml: SFTI Update License
+    - lint-openapi.yaml: SFTI Lint Specifications: OpenAPI Compliance
+    - lint-yaml.yaml: SFTI Lint Specifications: Yaml Compliance
+    - release.yaml: SFTI Release
+swissfintechinnovations/ca-security (1):
+    - license-update.yaml: SFTI Update License
+```
