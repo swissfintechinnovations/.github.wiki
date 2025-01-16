@@ -15,6 +15,7 @@ Repository Role `write`:
 | @rudiriegel                                    | Rudi Riegel       |
 | @simonmeyerm                                   | Simon Meyer       |
 | @thomasBexio                                   | Thomas Widmer     |
+| @ochatelain                                    | Olivier Chatelain |
 
 # ca-mortgage
 
