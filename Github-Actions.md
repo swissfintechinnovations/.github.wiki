@@ -11,16 +11,16 @@ We use `yamllint` as a linter for all yaml files in the Common API repos. The li
 All SFTI repos are using the same yamllint configuration to ensure uniform style of all APIs. The configuration file is stored at [`.github/.yamllint`](https://github.com/swissfintechinnovations/.github/blob/main/.github/.yamllint).
 
 
-## OpenApi Lint
+## OpenAPI Lint
 We use `redocly` as a linter for all openapi specification files in the Common API repos. The linter enforces to follow the [SFTI's Naming convertions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions). Please check the provided feedback from openAPI lint workflow and fix all _Errors_ found.
  
 All SFTI repos are using the same redocly configuration to ensure uniform style of all APIs. The configuration file is stored at [`.github/redocly.yaml`](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.yaml).
 
 
 ## Bundle API Spec
-This GitHub workflow automates the bundling of SFTI OpenAPI specification files using [Redocly CLI](https://redocly.com/docs/cli/commands/bundle). It preprocesses API schema files by resolving nested $ref references before generating a single bundled API specification. The workflow accepts an optional filenames input parameter, which specifies the YAML files (i.e. the template API file in src directory) to bundle. By default, all files matching src/*.yaml are bundled. This workflow can not run on protected branches (master) due to potential unexpected effects.
+This GitHub workflow automates the bundling of SFTI OpenAPI specification files using `redocly` ([Redocly CLI](https://redocly.com/docs/cli/commands/bundle)). It preprocesses API schema files by resolving nested $ref references before generating a single bundled API specification. The workflow accepts an optional filenames input parameter, which specifies the YAML files (i.e. the template API file in `src/` directory) to bundle. By default, all files matching `src/*.yaml` are bundled. This workflow can not run on protected branches (master) due to potential unexpected effects.
 
-The workflow is divided into to main steps: preprocessing and bundling. During preprocessing, the workflow resolves nested $ref references in YAML files to inline schema definitions. It scans for references pointing to the common schema folder (i.e. ./generic/) and replaces them with their actual contents. The proprocessed files (the file containing the $ref and the references file) are merged during the process. Duplicate keys will be overwritten, while keys of the file, which contains the $ref, will be preserved.
+The workflow is divided into to main steps: preprocessing and bundling. During preprocessing, the workflow resolves nested $ref references in YAML files to inline schema definitions. It scans for references pointing to the common schema folder (i.e. `./generic/`) and replaces them with their actual contents. The preprocessed files (the file containing the $ref and the references file) are merged during the process. Duplicate keys will be overwritten, while keys of the file, which contains the $ref, will be preserved.
 
 ```yaml
 # src/components/schemas/CardId.yaml
@@ -51,7 +51,7 @@ examples:
   - eb404f8d-656b-4e51-8872-88c42fa55536
 ```
 
-Once preprocessing is complete, the workflow proceeds with bundling the OpenAPI specification. The redocly bundle command processes each specified YAML file and saves the bundled output with the same filename in the repository root. After bundling, only the bundled OpenAPI spec files (*.yaml) are committed to the repository, while changes in src/ remain untouched to avoid unintended modifications.
+Once preprocessing is complete, the workflow proceeds with bundling the OpenAPI specification. The redocly bundle command processes each specified YAML file and saves the bundled output with the same filename in the repository root. After bundling, only the bundled OpenAPI spec files (`*.yaml`) are committed to the repository, while changes in `src/` remain untouched to avoid unintended modifications.
 
 It is important to ensure that all referenced YAML files exist before triggering the workflow. The workflow does not modify the original source files but processes and bundles them for consistency. If debugging is needed, logs can be checked for any warnings about missing references.
 
@@ -59,13 +59,13 @@ It is important to ensure that all referenced YAML files exist before triggering
 ## PR workflow
 The PR workflow is a combination of different workflows that are only triggered on pull requests. The workflow includes the following steps: 
 - check bundle exit status and time to ensure properly bundled API specs
-- run yaml-lint on src API files 
+- run yaml-lint on `src/**` API files 
 - run yaml-lint on bundled API files
 - run openapi-lint on bundled API files  
 
 
 ## Release Pipeline
-To simplify the release process, releases are created with this pipeline. The operational description of the release process is the responsibility of each CA repo and is documented on a corresponding wiki page. The workflow file is stored under the path {{repo}}/.github/workflows/release.yaml and can be started manually with the appropriate parameter selection. A description of the parameters is provided.  
+To simplify the release process, releases are created with this pipeline. The operational description of the release process is the responsibility of each CA repo and is documented on a corresponding wiki page. The workflow file is stored under the path `{{repo}}/.github/workflows/release.yaml` and can be started manually with the appropriate parameter selection. A description of the parameters is provided.  
 
 The pipeline and the content of the release body is preceded by a documentation of the planned release in the wiki of the corresponding repo. The structure of this documentation is defined in the [.github wiki](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Template) and must be followed for the successful execution of the pipeline.
 
