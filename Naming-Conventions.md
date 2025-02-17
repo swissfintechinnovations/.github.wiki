@@ -11,6 +11,7 @@ info:
     email: info@common-api.ch
   license:
     name: Apache 2.0
+    identifier: Apache-2.0
     url: https://www.apache.org/licenses/LICENSE-2.0.html
 servers:
   - url: https://...
