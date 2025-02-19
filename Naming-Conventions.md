@@ -266,16 +266,13 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   Description must end with a full stop
 ##### Parameter
 - path-parameter: `error`  
-  Path parameter name must be in camelCase format  
-  Path parameter name must end with 'Id'  
-  Path parameter reference must be named after `path_ + parameter name`  
+  Path parameter name must be in camelCase format 
+  Path parameter reference must be in snake\_case format  
   Path parameter must be present in endpoint path **
 - header-parameter: `error`  
   Header parameter name must be in Train-Case format  
   According to [RFC 6648](https://datatracker.ietf.org/doc/html/rfc6648) custom header parameter name should not start with a specific pattern, like the widely used 'X-' prefix **  
   Header parameter reference must be in snake_case format  
-  Header parameter reference must end with '\_in\_header'  
-  Optional header parameter reference must start with 'optional\_'
 - query-parameter: `error`  
   Query parameter name must be in snake\_case format  
   Query parameter reference must be in snake\_case format
