@@ -245,7 +245,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   For SFTI Specs: `externalDocs` description must be: _Find out more about SFTI API specifications._
   URL must be `https://www.common-api.ch` **
 - component-order: `error`  
-  Components are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure): schemas, parameters, securitySchemes, responses, headers
+  Components are ordered according to [SFTI API structure](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions#sfti-api-structure)
 - parameter-name-order: `error`  
   Parameters are ordered by their type: `in: path -> query -> header -> cookie`
 - parameter-object-order: `error`  
