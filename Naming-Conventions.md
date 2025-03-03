@@ -39,8 +39,16 @@ components:
   schemas:
     ...
 
+  # Reusable responses, such as 400 Bad Request or 401 Unauthorized 
+  responses:
+    ...
+
   # Reusable path, query, header and cookie parameters
   parameters:
+    ...
+
+  # Reusable response headers
+  headers:
     ...
 
   # Security scheme definitions
@@ -49,13 +57,6 @@ components:
       ...
     ...
 
-  # Reusable responses, such as 400 Bad Request or 401 Unauthorized 
-  responses:
-    ...
-
-  # Reusable response headers
-  headers:
-    ...
 ```
 
 Files are named according to their purpose and ending in `API.yaml`. For example, the SFTI API concering acccounts is therefore named `accountAPI.yaml`.
