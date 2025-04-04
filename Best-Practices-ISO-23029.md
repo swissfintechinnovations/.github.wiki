@@ -28,8 +28,8 @@ The resource path is a chain of one or more resource hops with the following com
 
 **Common API examples**:
 - `/accounts`: Returns the list of all accounts accessible for the logged in user
-- `/accounts/{accountID}`: Returns a specific account
-- `/accounts/{accountID}/transactions`: Transactions to and from the specified account
+- `/accounts/{accountId}`: Returns a specific account
+- `/accounts/{accountId}/transactions`: Transactions to and from the specified account
 
 This structure should be applied to the endpoints as far as possible, if no stringent (business) usage requirements speak against it.
 >    When multiple resource hops are specified within a resource path, it is assumed that each resource, except the first one, is semantically linked to the previous one in the path.
