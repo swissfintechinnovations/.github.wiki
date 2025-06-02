@@ -267,7 +267,7 @@ Rules flagged with `error` must be adhered to. Rules flagged with `warn` should 
   Description must end with a full stop
 ##### Parameter
 - path-parameter: `error`  
-  Path parameter name must be in camelCase format 
+  Path parameter name must be in camelCase format  
   Path parameter reference must be in snake\_case format  
   Path parameter must be present in endpoint path **
 - header-parameter: `error`  
