@@ -11,14 +11,17 @@
 **API Design Basics**
 - [General Remarks](https://github.com/swissfintechinnovations/.github/wiki/General-Remarks)
 - [Interface Structure](https://github.com/swissfintechinnovations/.github/wiki/Interface-Structure)
-- [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
 - [Character Set](https://github.com/swissfintechinnovations/.github/wiki/Character-Set)
 - [Meta Model](https://github.com/swissfintechinnovations/.github/wiki/Meta-Model)
 
+**API Spec Guidelines**
+- [Style Guide](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
+- [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
+
 **Common Implementation Guidelines**
-- [Style Guide Common API](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
 - [Principles and Standards](https://github.com/swissfintechinnovations/.github/wiki/Principles-and-Standards)
 - [Pagination](https://github.com/swissfintechinnovations/.github/wiki/Pagination)
+- [OperationId](https://github.com/swissfintechinnovations/.github/wiki/REST-API-OperationId-Naming-Best-Practices)
 - [GitHub Actions](https://github.com/swissfintechinnovations/.github/wiki/Github-Actions)
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
 - [Attribute mapping to ISO-20022](https://github.com/swissfintechinnovations/.github/wiki/Attribute-Mapping-to-ISO-20022)
