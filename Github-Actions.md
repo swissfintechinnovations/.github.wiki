@@ -10,6 +10,8 @@ We use `yamllint` as a linter for all yaml files in the Common API repos. The li
  
 All SFTI repos are using the same yamllint configuration to ensure uniform style of all APIs. The configuration file is stored at [`.github/.yamllint`](https://github.com/swissfintechinnovations/.github/blob/main/.github/.yamllint).
 
+The yamllint workflow uses the [yamllint v1.31.0](https://github.com/adrienverge/yamllint) open source tool.
+
 
 ## OpenAPI Lint
 We use `redocly` as a linter for all openapi specification files in the Common API repos. The linter enforces to follow the [SFTI's Naming convertions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions). Please check the provided feedback from openAPI lint workflow and fix all _Errors_ found.
