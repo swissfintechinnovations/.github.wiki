@@ -5,7 +5,7 @@
 **Best practice yaml syntax**  
 APIs are defined according to the [OpenAPI Specification (OAS)](https://swagger.io/specification/). OAS specifies OpenAPI documents in either YAML or JSON style. SFTI APIs follow the YAML style. Besides the general Schema (c.f. [Swagger documentation](https://swagger.io/specification/#schema)) we make some additional conventions for reasons of consistency.
 
-The style guides are checked automatically by [yamllint v1.31.0](https://github.com/adrienverge/yamllint) on every created Pull Request. 
+The style guides are checked automatically by [SFTI's yamllint GitHub Action](https://github.com/swissfintechinnovations/.github/wiki/Github-Actions#yaml-lint) on every created Pull Request. 
 The pipline automatically checks that the above defined guidelines are applied to the ca-APIs comprehensively. 
 Please keep warnings at a minimum and ignore them only if its reasonable. Be aware that this linter is still a static checking of the provided code, so it might be possible to fool the linter and bypass the rules. Also this is not desired.
 
