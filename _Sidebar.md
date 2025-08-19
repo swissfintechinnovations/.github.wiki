@@ -14,7 +14,7 @@
 - [Character Set](https://github.com/swissfintechinnovations/.github/wiki/Character-Set)
 - [Meta Model](https://github.com/swissfintechinnovations/.github/wiki/Meta-Model)
 
-**API Spec Guidelines**
+**Common API Specification Guidelines**
 - [Style Guide](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
 - [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
 
