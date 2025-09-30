@@ -1,5 +1,14 @@
 This guide gives you a pragmatic and short path to contributing to SFTI Common API repositories. It summarizes how to engage, where to make changes, how reviews and GitHub Actions work, and the quality standards SFTI sets.
 
+> **Checklist**
+> 1. Read the repo's `CONTRIBUTING.md`
+> 2. Open a dedicated issue describing the change request
+> 3. Participate in the stream meeting and have the proposed change request approved by the community
+> 4. Create new branch and implement changes only in `src/*.yaml` files
+> 5. Create PR and provide a description summarizing the changes
+> 6. Review changes in bundled spec (use diff view) and fix any failing checks
+> 7. Review and approval of the PR by the community; merge by the SFTI maintainers / stream leads 
+
 ## 1) Engage with the Community
 - Start with the repo's `CONTRIBUTING.md`. Each API repo defines contribution expectations and the preferred channels for issues, enhancements, and discussions. Read also for first-time contribution.
 - Open an Issue for feature requests or comments. Use the repository's issue sections and the provided templates to request changes or new features. We kindly ask you to view existing (and closed) issues to avoid duplicates.
@@ -29,8 +38,11 @@ This guide gives you a pragmatic and short path to contributing to SFTI Common A
 ## 6) Code of Conduct
 The SFTI common API community is committed to professional collaboration. SFTI's Principles of Cooperation set expectations for respectful, outcome-oriented collaboration across working groups and contributors. [GitHub](https://github.com/swissfintechinnovations/.github/wiki/Principles-of-Cooperation)
 
-> Licensing. API specifications are typically Apache-2.0 licensed, respect deviating licensing especially for our GitHub Wikis. Check the repo’s `LICENSE` file as well as [SFTI's license approach](https://github.com/swissfintechinnovations/.github/wiki/License). 
+> **Licensing.** API specifications are typically Apache-2.0 licensed, respect deviating licensing especially for our GitHub Wikis. Check the repo’s `LICENSE` file as well as [SFTI's license approach](https://github.com/swissfintechinnovations/.github/wiki/License). 
 
 
 ### Important Links
-
+- [SFTI Wiki](https://github.com/swissfintechinnovations/.github/wiki)
+- [Style Guide](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
+- [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
+- [Principles of Cooperation](https://github.com/swissfintechinnovations/.github/wiki/Principles-of-Cooperation)
