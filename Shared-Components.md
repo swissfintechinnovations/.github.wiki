@@ -49,7 +49,7 @@ The first part (before `# --`) contains metadate of the shared component used fo
 Goal: coordinate changes so all consuming APIs remain compatible.
 
 **Process**
-1. Change Proposal (Issue) in `.github` repo: State Motivation, list of affected API repos, and propose change.
+1. Change proposal (as GitHub issue) in `.github` repo: State motivation, list of affected API repos, and propose change.
 2. Draft PR in `.github` repo: Update the component, adjust x-version, add CHANGELOG entry.
 3. Discuss proposed change with Stream Leads, in doubt ask community for feedback 
 4. All (at least all affected) Stream Leads must approve the PR by submitting a PR review.
@@ -64,7 +64,7 @@ Goal: coordinate changes so all consuming APIs remain compatible.
 - Aligned with a recognized standard
 
 **Process**
-1. Proposal Issue in `.github` with use cases and norm references.
+1. Proposal issue in `.github` with use cases and norm references.
 2. PR adding shared_components/<name>.yaml in `.github` repo.
 3. Discuss proposed change with Stream Leads, in doubt ask community for feedback 
 4. All Stream Leads must approve the PR by submitting a PR review and identify whether APIs are affected.
