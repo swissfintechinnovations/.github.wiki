@@ -1,5 +1,6 @@
 **Wiki**
 - [Home](https://github.com/swissfintechinnovations/.github/wiki)
+- [How to Start & Contribute](https://github.com/swissfintechinnovations/.github/wiki/How-to-Start-&-Contribute)
 
 **Collaboration Essentials**
 - [Working Group](https://github.com/swissfintechinnovations/.github/wiki/Working-Group)
