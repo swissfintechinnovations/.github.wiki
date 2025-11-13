@@ -11,12 +11,12 @@ This guide gives you a pragmatic and short path to contributing to SFTI Common A
 
 ## Engage with the Community
 - Start with the repo's `CONTRIBUTING.md`. Each API repo defines contribution expectations and the preferred channels for issues, enhancements, and discussions. Read also for first-time contribution.
-- Open an Issue for feature requests or comments. Use the repository's issue sections and the provided templates to request changes or new features. We kindly ask you to view existing (and closed) issues to avoid duplicates.
+- Open an issue for feature requests or comments. Use the repository's issue sections and the provided templates to request changes or new features. We kindly ask you to view existing (and closed) issues to avoid duplicates.
 - Use the GitHub Wiki for API related information. The organization's shared wiki ([SFTI wiki](https://github.com/swissfintechinnovations/.github/wiki)) covers organizational topics like architecture principles, versioning, naming, release management, and more.
 
 ## Using the API Specifications
 - Root-level YAML files (named `<stream>API.yaml`) are the working group's main results. They are the community-approved, bundled OpenAPI specifications meant for implementing party to consume. 
-- the main branch reflects current development state. The implementing parties are encouraged to implement only official SFTI releases and not intermediate specifications from the current main branch. Use the repository's Releases tab (on the right handside of the repository) as your implementation baseline. 
+- The main branch reflects current development state. The implementing parties are encouraged to implement only official SFTI releases and not intermediate specifications from the current main branch. Use the repository's Releases tab (on the right handside of the repository) as your implementation baseline. 
 - If you're interested in upcoming changes track main branch, review the issues and participate stream meetings. Refer to the `CONTRIBUTING.md`, if you want to join the stream meetings. 
 
 ## Implementing Features for an API Specification
