@@ -1,9 +1,9 @@
 This guide gives you a pragmatic and short path to contributing to SFTI Common API repositories. It summarizes how to engage, where to make changes, how reviews and GitHub Actions work, and the quality standards SFTI sets.
 
-> **Checklist**
+> **Contribution How-To**
 > 1. Read the repo's `CONTRIBUTING.md`
 > 2. Open a dedicated issue describing the change request
-> 3. Participate in the stream meeting and have the proposed change request approved by the community
+> 3. Participate in the next stream meeting, present your issue and have the proposed change request approved by the community
 > 4. Create new branch and implement changes only in `src/*.yaml` files
 > 5. Create PR and provide a description summarizing the changes
 > 6. Review changes in bundled spec (use diff view) and fix any failing checks
