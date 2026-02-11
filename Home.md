@@ -73,6 +73,25 @@ In coordination with the relevant stakeholders, we support **periodic informatio
 
 This gives also policymakers and authorities a clear, fact-based view of the implementation progress and supports a **market-led but transparent approach** to Open Finance.
 
+## Benefits for market participants
+By engaging with the SFTI Common API Working Group – whether as a member, a stream participant or a consumer of the standards – market participants gain:
+
+### For banks, insurers and pension funds
+* **Lower integration costs** thanks to shared standards and reusable implementation guidelines
+* **Faster time-to-market** for new Open Finance use cases, based on ready-to-use, community-tested API standards
+* **Reduced strategic risk**, as APIs align with the broader Swiss role model for Open Finance agreed between SFTI, SBA and other key actors
+
+### For fintechs, insurtechs and technology providers
+* **Consistent, predictable interfaces** across multiple financial institutions
+* A clear view **of which APIs are available and supported**, via the SFTI API catalogue and I14Y
+* A direct channel to contribute requirements and feedback into the evolution of standards
+
+### For the Swiss financial centre and its clients
+* A **solid technical foundation for innovative, client centered services** across banking, insurance and pensions
+* Stronger **international competitiveness**, by combining a market driven approach with recognized, interoperable standards
+* Increased **trust and transparency** through open licensing and public documentation of API standards
+
+
 
 
 
