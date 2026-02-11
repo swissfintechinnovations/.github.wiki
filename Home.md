@@ -111,30 +111,11 @@ We monitor and, where useful, align with international initiatives such as Open 
 
 In short, the SFTI CA is the **central coordination and standardisation hub for Open Finance APIs in Switzerland** – turning industry collaboration into concrete, implementable API standards that the market can build on.
 
+## Outlook
+The SFTI CA focuses on working consistently on the **benefit of end clients**. The objectives pursued are on the one hand to enable a **360-degree view of all assets** localized at financial institutions, insurers and pension funds, both assets and liabilities (loans, insurance contributions). The read-only APIs required for this are relatively easy to specify and implement and can provide great benefits (assets cockpit/dashboard).
 
+On the other hand, it must be checked whether the necessary API standards should also be developed for **cross-bank balance sheet-changing operations** (e.g. cross-bank payment initiation). However, this requires positive business cases for the participating institutions to justify the implementation costs, which can be significant here.
 
+In addition, regulatory compliance and the best possible security must always be ensured (API security and authorisation management).
 
-
-
-
-
-## Goals and vision
-By developing standardisation recommendations for API specifications and supporting implementations, the SFTI CA pursues three goals:
-- Simplifying existing digital services. 
-- Ensuring that new digital services can be introduced efficiently and scalably.
-- To promote the nationwide dissemination of standardised API solutions, primarily in exchange between partners (banks among themselves or with TPPs), but also for internal bank use.
-
-In all its tasks, the SFTI CA stands for the values and visions:
-- Creation of common standards: The participating Swiss banks and insurance companies each agree on a single API standardisation recommendation per business case.
-- Support for independent implementations: Each provider is free to implement the API standard as long as the results fully comply with the API standard.
-- Promote innovative approaches: Open up new business models based on use cases.
-- Market-driven and adaptable to new requirements: The regular exchange between the broad community of Swiss banks, insurance companies, fintechs and solution partners means that changes can be implemented in a coordinated manner.
-
-## The approach
-The various streams of the SFTI CA focus primarily on the standardisation of technical API specifications for the Swiss market. However, connected areas are also addressed, such as consent management or the use of webhooks.  
-The central management of standardisation recommendations in Switzerland allows synergies to be better utilised. It also ensures the consistency of these recommendations across different business areas. In an increasingly networked world in which the use of APIs continues to grow, SFTI can act as a coordination organisation. This makes the realisation effort for new APIs as efficient and resource-saving as possible and ensures the scalability of the implementation.
-
-## The international perspective
-Other initiatives such as [Open Banking UK](https://www.openbanking.org.uk/) or [the Berlin Group](https://www.berlin-group.org/) are also working on the definition of Open Finance APIs - so why not co-operate?
-What seems very desirable in theory is in fact associated with significant barriers. Regulatory framework conditions are particularly decisive here. These can also give rise to partial solutions that would be implemented fundamentally differently in a market-driven approach for cost reasons, such as consent management (i.e. the management of user consents that allow third-party providers to access a user's personal or financial data) and the qualified authorisation of TPPs. A sustainable alignment of standardisation efforts across differently regulated economic areas therefore has only a very limited perspective.  
-However, the complexity associated with different regional API standards is relativised by the fact that the supported business cases themselves are already based on certain (quasi-)standards, such as ISO20022, FIX and EBICS. This makes it possible to map the API specifications to each other with reasonable effort.
+Furthermore, in the context of current initiatives (e.g. e-ID) new use cases can arise that rely on standardised and open APIs.
