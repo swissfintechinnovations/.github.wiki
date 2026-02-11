@@ -5,18 +5,13 @@
 ---
 
 # SFTI Common API Working Group
-Swiss Fintech Innovations ([SFTI](https://swissfintechinnovations.ch/)) is an independent association of Swiss financial institutions and partner organisations committed to driving collaboration and digital innovation in the financial services industry. Within this framework, the **Common API Working Group (SFTI CA)** is the industry forum for the standardisation and governance of APIs for the financial industry (business and cross functional) in Switzerland. Established in 2016, it brings together banks, insurers, pension funds, fin- and insurtechs, technology providers and other relevant players to design, maintain and promote common API standards for the Swiss market. 
+Swiss Fintech Innovations ([SFTI](https://swissfintechinnovations.ch/)) is an independent association of Swiss financial institutions and partner organisations committed to driving collaboration and digital innovation in the financial services industry. Within this framework, the **Common API Working Group (SFTI CA)** is the industry forum for the standardisation and governance of APIs for the financial industry (business and cross functional) in Switzerland. Established in 2016, it brings together banks, insurers, pension funds, fintechs and insurtechs, technology providers and other relevant players to design, maintain and promote common API standards for the Swiss market. 
 
 Our mission is simple: **we make Open Finance in Switzerland technically feasible, commercially scalable and easy to adopt**.
 
 The working group is organized entirely on a **voluntary basis and without financial interests**. In doing so, the key topics are selected and addressed jointly by all stakeholders involved. 
 
-All work results of the Common API Working Group are published openly on [GitHub](https://github.com/swissfintechinnovations). API specifications are licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0), and documentation, whitepapers and other artefacts under [Creative Common BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0).([GitHub](https://github.com/swissfintechinnovations/.github/wiki))
-
-
-
-
-Swiss Fintech Innovations ([SFTI](https://swissfintechinnovations.ch/)) is an independent association of Swiss financial institutions and partner organisations that promotes collaboration and digital innovation in the financial services industry. The Common API working group was also established in 2016, the year the association was founded (SFTI CA). This working group develops and oversees standardisation recommendations, supports other Swiss initiatives and consolidates all work results on [GitHub](https://github.com/swissfintechinnovations) and the [Common API website](https://swissfintechinnovations.ch/projects/common-api). All work results are open source, the licence models used are [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) for APIs and [Creative Common BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) for documentation, whitepapers, and other working results.
+All work results of the Common API Working Group are published openly on [GitHub](https://github.com/swissfintechinnovations). API specifications are licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0), and documentation, whitepapers and other artefacts under [Creative Common BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0).
 
 ## Goals and vision
 By developing standardisation recommendations for API specifications and supporting implementations, the SFTI CA pursues three goals:
