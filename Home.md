@@ -11,7 +11,16 @@ Our mission is simple: **we make Open Finance in Switzerland technically feasibl
 
 The working group is organized entirely on a **voluntary basis and without financial interests**. In doing so, the key topics are selected and addressed jointly by all stakeholders involved. 
 
-All work results of the Common API Working Group are published openly on [GitHub](https://github.com/swissfintechinnovations). API specifications are licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0), and documentation, whitepapers and other artefacts under [Creative Common BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0).
+All work results of the Common API Working Group are published openly on [GitHub](https://github.com/swissfintechinnovations). API specifications are licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0), documentation, whitepapers and other artifacts under [Creative Common BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0).
+
+# Our role in the Swiss financial centre
+SFTI, together with the [Swiss Bankers Association](https://www.swissbanking.ch/en/topics/digitalisation-innovation-and-cyber-security/open-banking?utm_source=chatgpt.com) (SBA) and other stakeholders, has agreed a shared role model for Open Banking and Open Finance in Switzerland. In this model, **SFTI acts as the central forum for business and technical principles and recommendations for Open Finance APIs**, while the SBA coordinates the industry’s political and public positioning.
+
+Within SFTI, the **Common API Working Group (SFTI CA)**:
+* monitors and coordinates the development of Open Finance foundations in the Swiss market, and
+* serves as the central **API standards body** for the financial industry – providing a single, neutral place to align different initiatives, avoid fragmentation and accelerate market adoption of interoperable APIs.
+
+Our recommendations form the technical backbone for concrete Open Finance use cases in areas such as payments, cards, wealth, mortgages, loans and pensions.
 
 ## Goals and vision
 By developing standardisation recommendations for API specifications and supporting implementations, the SFTI CA pursues three goals:
