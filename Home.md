@@ -25,7 +25,7 @@ Our recommendations form the technical backbone for concrete Open Finance use ca
 ## Mandate and core tasks
 To anchor Open Finance APIs as a robust, market-wide infrastructure, the SFTI CA has a clear mandate and set of tasks:
 
-1. Onboard and shape new Open Finance API initiatives
+### Onboard and shape new Open Finance API initiatives
 We review and include new API initiatives as dedicated “streams” when they address Open Finance domains that are not yet covered. Each initiative must meet defined eligibility criteria:
 * It covers at least one of the following areas: payments, investments, financing, pension provision (pillars 1, 2, 3), customer management, insurance or pension funds.
 * At least three legal entities – of which at least two are banks, insurance companies or pension funds – have expressed interest in implementing the API.
