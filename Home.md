@@ -91,6 +91,26 @@ By engaging with the SFTI Common API Working Group – whether as a member, a st
 * Stronger **international competitiveness**, by combining a market driven approach with recognized, interoperable standards
 * Increased **trust and transparency** through open licensing and public documentation of API standards
 
+## Principles and way of working
+All activities of the Common API Working Group are guided by clear principles:
+
+### One standard per use case
+For each use case, participating Swiss financial institutions strive to agree on **one common API standardisation recommendation**.
+
+### Implementation neutrality
+Each provider is **free to implement the APIs** with their own technology stack, if the implementation is fully compliant with the specification.
+
+### Open, collaborative participation
+The working group is open to all stakeholders with a concrete connection to the Swiss financial centre. Participation is organised in different involvement levels (core teams, selective contributors, information recipients), all with an equal say in decision-making. This **applies to companies that are not members of SFTI**.
+
+### Market-driven and adaptable
+Regular exchange within a broad community of banks, insurers, pension funds, fintechs and solution partners ensures that standards evolve in line with **real market needs** and can be updated in a coordinated way.
+
+### Internationally aware, Swiss-focused
+We monitor and, where useful, align with international initiatives such as Open Banking UK and the Berlin Group, while recognising that differing regulatory frameworks limit full harmonisation. Our focus is on **pragmatic interoperability** that works for the Swiss context.
+
+In short, the SFTI CA is the **central coordination and standardisation hub for Open Finance APIs in Switzerland** – turning industry collaboration into concrete, implementable API standards that the market can build on.
+
 
 
 
