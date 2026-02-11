@@ -13,7 +13,7 @@ The working group is organized entirely on a **voluntary basis and without finan
 
 All work results of the Common API Working Group are published openly on [GitHub](https://github.com/swissfintechinnovations). API specifications are licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0), documentation, whitepapers and other artifacts under [Creative Common BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0).
 
-# Our role in the Swiss financial centre
+## Our role in the Swiss financial centre
 SFTI, together with the [Swiss Bankers Association](https://www.swissbanking.ch/en/topics/digitalisation-innovation-and-cyber-security/open-banking?utm_source=chatgpt.com) (SBA) and other stakeholders, has agreed a shared role model for Open Banking and Open Finance in Switzerland. In this model, **SFTI acts as the central forum for business and technical principles and recommendations for Open Finance APIs**, while the SBA coordinates the industry’s political and public positioning.
 
 Within SFTI, the **Common API Working Group (SFTI CA)**:
@@ -21,6 +21,53 @@ Within SFTI, the **Common API Working Group (SFTI CA)**:
 * serves as the central **API standards body** for the financial industry – providing a single, neutral place to align different initiatives, avoid fragmentation and accelerate market adoption of interoperable APIs.
 
 Our recommendations form the technical backbone for concrete Open Finance use cases in areas such as payments, cards, wealth, mortgages, loans and pensions.
+
+## Mandate and core tasks
+To anchor Open Finance APIs as a robust, market-wide infrastructure, the SFTI CA has a clear mandate and set of tasks:
+
+1. Onboard and shape new Open Finance API initiatives
+We review and include new API initiatives as dedicated “streams” when they address Open Finance domains that are not yet covered. Each initiative must meet defined eligibility criteria:
+* It covers at least one of the following areas: payments, investments, financing, pension provision (pillars 1, 2, 3), customer management, insurance or pension funds.
+* At least three legal entities – of which at least two are banks, insurance companies or pension funds – have expressed interest in implementing the API.
+* There is a clearly defined “vessel” (governance body/team) responsible for the (further) development of the API.
+
+This ensures that new APIs are market-relevant, multi party and sustainably maintained.
+
+2. Further develop the Swiss Open Finance API portfolio
+We coordinate the continuous further development of existing Open Finance APIs in close collaboration with banks, technology providers and other stakeholders in topic-specific streams.
+API work can also be initiated outside a formal stream (e.g. in other industry initiatives like OpenWealth). However, these initiatives commit to active participation in the Common API Stream Leads Working Group to ensure overall coherence across the Swiss API landscape.
+3. Define implementation and publications standards
+We specify and maintain implementation guidelines that guarantee consistency and quality across all Open Finance APIs, including:
+•	style guide and naming conventions
+•	API versioning and deprecation rules
+•	common patterns (e.g. pagination, error handling, HTTP response codes)
+These guidelines make it easier for banks and providers to implement multiple APIs in a uniform way and reduce integration costs.
+4. Set publication requirements and participation duties
+We define publication requirements and clarify duties of participation for API owners when publishing Open Finance APIs under the SFTI umbrella.
+This includes expectations on documentation quality, openness, maintenance of GitHub repositories and transparent change management – so that market participants can rely on up to date, well-documented, stable APIs.
+5. Operate the Swiss Open Finance API catalogue
+We maintain a central catalogue of Open Finance APIs for the Swiss market via our [GitHub](https://github.com/swissfintechinnovations) repositories. This provides:
+•	a single entry point for all SFTI Open Finance APIs
+•	clear visibility of which APIs exist, in which version and for which business domains
+•	transparent ownership and contact points per API
+In addition, Open Finance APIs are published on the [national interoperability platform i14y](https://www.i14y.admin.ch/), Switzerland’s official metadata catalogue for data, electronic interfaces and public digital services. This increases market visibility and ensures that all market participants – financial institutions, fintechs, infrastructure providers and public entities – can easily find and reference the APIs.
+6. Coordinate initiatives and avoid overlaps
+We ensure ongoing coordination with all relevant initiatives and organisations in the Open Finance ecosystem to:
+•	align activities at an early stage
+•	realise synergies in development and implementation
+•	avoid duplicate or conflicting API specifications
+•	ensure that the work results submitted are broadly aligned with the financial sector
+This coordination role is essential to prevent fragmentation and to keep the Swiss Open Finance landscape coherent, scalable and investment friendly. The SFTI CA is not a platform for commercial interests and needs of individual players.
+7. Report on Open Finance API progress
+In coordination with the relevant stakeholders, we support periodic information exchange with the State Secretariat for International Finance (SIF) on the status quo of Open Finance API implementation in Switzerland.
+This gives also policymakers and authorities a clear, fact-based view of the implementation progress and supports a market-led but transparent approach to Open Finance.
+
+
+
+
+
+
+
 
 ## Goals and vision
 By developing standardisation recommendations for API specifications and supporting implementations, the SFTI CA pursues three goals:
