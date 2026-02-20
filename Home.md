@@ -14,10 +14,10 @@ The working group is organized entirely on a **voluntary basis and without finan
 All work results of the Common API Working Group are published openly on [GitHub](https://github.com/swissfintechinnovations). API specifications are licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0), documentation, whitepapers and other artifacts under [Creative Common BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0).
 
 ## Our role in the Swiss financial centre
-[SFTI](https://swissfintechinnovations.ch/), together with the [Swiss Bankers Association](https://www.swissbanking.ch/en/topics/digitalisation-innovation-and-cyber-security/open-banking?utm_source=chatgpt.com) (SBA) and other stakeholders (e.g. [OpenWealth Association](https://openwealth.ch)), has agreed a shared role model for Open Banking and Open Finance in Switzerland. In this model, [SFTI](https://swissfintechinnovations.ch/) acts as the **central forum for business and technical principles and recommendations for Open Finance APIs**, while the SBA coordinates the industry’s political and public positioning.
+[SFTI](https://swissfintechinnovations.ch/), together with the Swiss Bankers Association [(SBA)](https://www.swissbanking.ch/) and other stakeholders (e.g. [OpenWealth Association](https://openwealth.ch)), has agreed a shared role model for Open Banking and Open Finance in Switzerland. In this model, [SFTI](https://swissfintechinnovations.ch/) acts as the **central forum for business and technical principles and recommendations for Open Finance APIs**, while the SBA coordinates the industry’s political and public positioning.
 
-Within [SFTI](https://swissfintechinnovations.ch/), the [SFTI CA](https://swissfintechinnovations.ch/projects/common-api/):
-* monitors and coordinates the development of Open Finance foundations in the Swiss market, and
+The [SFTI CA](https://swissfintechinnovations.ch/projects/common-api/):
+* **monitors and coordinates the development of Open Finance foundations** in the Swiss market, and
 * serves as the central **API standards body** for the financial industry – providing a single, neutral place to align different initiatives, avoid fragmentation and accelerate market adoption of interoperable APIs.
 
 Our recommendations form the technical backbone for concrete Open Finance use cases in areas such as payments, cards, wealth, mortgages, loans and pensions.
@@ -69,7 +69,7 @@ We ensure **ongoing coordination** with all relevant initiatives and organisatio
 This coordination role is essential to prevent fragmentation and to keep the Swiss Open Finance landscape **coherent, scalable and investment friendly**. The [SFTI CA](https://swissfintechinnovations.ch/projects/common-api/) is not a platform for commercial interests and needs of individual players.
 
 ### Report on Open Finance API progress
-In coordination with the relevant stakeholders, we support **periodic information exchange with the State Secretariat for International Finance (SIF)** on the status quo of Open Finance API implementation in Switzerland.
+In coordination with the relevant stakeholders, we support **periodic information exchange with the State Secretariat for International Finance** [(SIF)](https://www.sif.admin.ch/de) on the status quo of Open Finance API implementation in Switzerland.
 
 This gives also policymakers and authorities a clear, fact-based view of the implementation progress and supports a **market-led but transparent approach** to Open Finance.
 
@@ -79,7 +79,7 @@ By engaging with the [SFTI CA](https://swissfintechinnovations.ch/projects/commo
 ### For banks, insurers and pension funds
 * **Lower integration costs** thanks to shared standards and reusable implementation guidelines
 * **Faster time-to-market** for new Open Finance use cases, based on ready-to-use, community-tested API standards
-* **Reduced strategic risk**, as APIs align with the broader Swiss role model for Open Finance agreed between SFTI, SBA and other key actors
+* **Reduced strategic risk**, as APIs align with the broader Swiss role model for Open Finance agreed between [SFTI](https://swissfintechinnovations.ch/), [SBA](https://www.swissbanking.ch/) and other key actors
 * Opportunity for **knowhow-exchange in a trusted environment**
 
 ### For fintechs, insurtechs and technology providers
