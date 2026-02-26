@@ -20,9 +20,11 @@ All SFTI repos are using the same redocly configuration to ensure uniform style 
 
 
 ## Bundle API Spec
-This GitHub workflow automates the bundling of SFTI OpenAPI specification files using `redocly` ([Redocly CLI](https://redocly.com/docs/cli/commands/bundle)). It preprocesses API schema files by resolving nested $ref references before generating a single bundled API specification. The workflow accepts an optional filenames input parameter, which specifies the YAML files (i.e. the template API file in `src/` directory) to bundle. By default, all files matching `src/*.yaml` are bundled. This workflow can not run on protected branches (master) due to potential unexpected effects.
+This GitHub workflow automates the bundling of SFTI OpenAPI specification files using `redocly` ([Redocly CLI](https://redocly.com/docs/cli/commands/bundle)). It preprocesses API schema files by resolving nested $ref references before generating a single bundled API specification. This workflow can not run on protected branches (master) due to potential unexpected effects.
 
-The workflow is divided into to main steps: preprocessing and bundling. During preprocessing, the workflow resolves nested $ref references in YAML files to inline schema definitions. It scans for references pointing to the common schema folder (i.e. `./generic/`) and replaces them with their actual contents. The preprocessed files (the file containing the $ref and the references file) are merged during the process. Duplicate keys will be overwritten, while keys of the file, which contains the $ref, will be preserved.
+The definition of the workflow and the specification of the rules are controlled centrally via the .github repo. In the `.github/workflows/redocly.yaml` config file, which is located in each repo, you can individually control how and which API specs should be bundled (due to different requirements across the various streams).
+
+The workflow is divided into to main steps: preprocessing, bundling and auto-formatting. During preprocessing, the workflow resolves nested $ref references in YAML files to inline schema definitions. It scans for references pointing to the common schema folder (i.e. `./generic/`) and replaces them with their actual contents. The preprocessed files (the file containing the $ref and the references file) are merged during the process. Duplicate keys will be overwritten, while keys of the file, which contains the $ref, will be preserved.
 
 ```yaml
 # src/components/schemas/CardId.yaml
@@ -53,7 +55,23 @@ examples:
   - eb404f8d-656b-4e51-8872-88c42fa55536
 ```
 
-Once preprocessing is complete, the workflow proceeds with bundling the OpenAPI specification. The redocly bundle command processes each specified YAML file and saves the bundled output with the same filename in the repository root. After bundling, only the bundled OpenAPI spec files (`*.yaml`) are committed to the repository, while changes in `src/` remain untouched to avoid unintended modifications.
+Once preprocessing is complete, the workflow proceeds with bundling the OpenAPI specification. The redocly bundle command processes each specified YAML file and saves the bundled output in the repository root as defined in the redocly config file. 
+
+Due to inconsistencies in the redocly tool, the generated files are auto-formatted after merging the API specs files. The API specs are sorted according to the [style guide](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs) and [naming conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions). This sorting is done using scripts from the `.github/autoformat/` folder of the .github repository:
+
+`autoformat_spec.py`:  
+- Sorting the root level elements of the OpenAPI spec according to naming conventions
+- Sorting the component section according to naming conventions
+
+`autoformat_parameter.py`:  
+- Sorting parameter objects according to style guide
+
+`autoformat_schema.py`:  
+- Sorting the schema objects according to style guide
+- Sorting the required list in schemas alphabetically
+- Sorting properties required before optional objects  (alphabetically)
+
+After the bundling process, only the bundled OpenAPI spec files (`*.yaml`) are committed to the repository, while changes in `src/` remain untouched to avoid unintended modifications.
 
 It is important to ensure that all referenced YAML files exist before triggering the workflow. The workflow does not modify the original source files but processes and bundles them for consistency. If debugging is needed, logs can be checked for any warnings about missing references.
 
