@@ -95,6 +95,7 @@ From now on, we highly suggest implementing an order of fields. That means all f
 parameters:
   - in: path
     name: exampleParameter
+    description: path parameter
     required: true
     schema:
       type: data type
@@ -103,7 +104,6 @@ parameters:
       pattern: '[A-Za-z]{0-9}'
       default: default value
     example: this parameter looks like this 
-    description: path parameter
 ```
   
 
@@ -139,13 +139,14 @@ paths:
     parameters:
       - in: path
         name: exampleParameter
+        description: path parameter
         required: true
         schema:
           type: string
         example: this parameter looks like this 
-        description: path parameter
       - in: query
         name: language
+        description: Language of the example API.
         schema:
           type: string
           enum:
@@ -155,7 +156,6 @@ paths:
             - en
           default: en
         example: fr
-        description: Language of the example API.
       - $ref: '#/components/parameters/example'
     responses:
         '200':
@@ -174,14 +174,14 @@ components:
     example: 
       in: query
       name: globalExample
+      description: >
+        Global example parameter (SCOPE: Ex). Note, use quotes here due to the colon.
       schema:
         type: integer
         minimum: 0
         maximum: 20
         default: 3
       example: 10
-      description: >
-        Global example parameter (SCOPE: Ex). Note, use quotes here due to the colon.
 
 
 ```
