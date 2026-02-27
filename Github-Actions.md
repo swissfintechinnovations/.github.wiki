@@ -6,6 +6,9 @@ To ensure maintainability and consistency, SFTI repos make use of reusable workf
 
 
 ## Yaml Lint
+> [!NOTE]
+> If you encounter any issues with the yaml lint action or yamllint tool regarding errors found in the API Spec, you can find a description of the rules with further information and examples in the [official documentation](https://yamllint.readthedocs.io/en/stable/rules.html). If this does not resolve the issue, please contact the stream lead of the repository.
+
 We use `yamllint` as a linter for all yaml files in the Common API repos. The linter enforces to follow the [SFTI's Style Guides](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs). Please check the provided feedback from yamllint and fix all _Errors_ found.
  
 All SFTI repos are using the same yamllint configuration to ensure uniform style of all APIs. The configuration file is stored at [`.github/.yamllint`](https://github.com/swissfintechinnovations/.github/blob/main/.github/.yamllint).
@@ -14,6 +17,9 @@ The yamllint workflow uses the [yamllint v1.31.0](https://github.com/adrienverge
 
 
 ## OpenAPI Lint
+> [!NOTE]
+> If you encounter any issues with the openapi lint action or redocly regarding errors found in the API Spec, you can find a description of the rules with further information and examples in the [official documentation](https://redocly.com/docs/cli/rules/built-in-rules). If this does not resolve the issue, please contact the stream lead of the repository.
+
 We use `redocly` as a linter for all openapi specification files in the Common API repos. The linter enforces to follow the [SFTI's Naming convertions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions). Please check the provided feedback from openAPI lint workflow and fix all _Errors_ found.
  
 All SFTI repos are using the same redocly configuration to ensure uniform style of all APIs. The configuration file is stored at [`.github/redocly.yaml`](https://github.com/swissfintechinnovations/.github/blob/main/.github/redocly.yaml).
