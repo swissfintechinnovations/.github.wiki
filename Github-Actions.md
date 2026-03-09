@@ -66,8 +66,8 @@ Once preprocessing is complete, the workflow proceeds with bundling the OpenAPI 
 Due to inconsistencies in the redocly tool, the generated files are auto-formatted after merging the API specs files. The API specs are sorted according to the [style guide](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs) and [naming conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions). This sorting is done using scripts from the `.github/autoformat/` folder of the .github repository:
 
 `autoformat_spec.py`:  
-- Sorting the root level elements of the OpenAPI spec according to naming conventions
-- Sorting the component section according to naming conventions
+- Sorting the root level elements of the OpenAPI spec according to style guide
+- Sorting the component section according to style guide
 
 `autoformat_parameter.py`:  
 - Sorting parameter objects according to style guide
