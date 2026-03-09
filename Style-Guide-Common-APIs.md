@@ -50,6 +50,143 @@ For any yamllint error you might might not understand (yamllint error messages a
 **Field order**  
 See Nice to Have section.
 
+## API Spec Structure
+All SFTI API specs follow the same sorting rules.  
+
+**Main Structure**
+```yaml
+openapi: Major.minor.bugfix
+info:
+  version: Major.minor.bugfix
+  title: string
+  description: string or multiline string
+  contact:
+    email: info@common-api.ch
+  license:
+    name: Apache 2.0
+    identifier: Apache-2.0
+    url: https://www.apache.org/licenses/LICENSE-2.0.html
+servers:
+  - url: https://...
+externalDocs:
+  description: Find out more about SFTI API specifications.
+  url: https://www.common-api.ch
+
+tags:
+  - name: string
+    description: string.
+  - ...
+
+security:
+  - OAuth2:
+      - read
+      - write
+      - ...
+  ...
+
+paths:
+  ...
+
+webhooks:
+  ...
+components:
+  # Reusable schemas (data models)
+  schemas:
+    ...
+
+  # Reusable responses, such as 400 Bad Request or 401 Unauthorized 
+  responses:
+    ...
+
+  # Reusable path, query, header and cookie parameters
+  parameters:
+    ...
+
+  examples:
+    ...
+
+  requestBodies:
+    ...
+
+  # Reusable response headers
+  headers:
+    ...
+
+  # Security scheme definitions
+  securitySchemes:
+    OAuth2:
+      ...
+    ...
+
+  links:
+    ...
+
+  callbacks:
+    ...
+
+  callbacks:
+    ...
+```
+
+**Parameters**
+```yaml
+  - in: path
+    name: exampleParameter
+    description: path parameter
+    required: true
+    schema:
+      type: data type
+      minimum: min
+      maximum: max
+      pattern: '[A-Za-z]{0-9}'
+      default: default value
+    example: this parameter looks like this 
+```
+
+**Schema**  
+The order of schema objects is defined by the following list. Please note that different objects cannot be used together to form a semantically and syntactically correct schema object.
+```
+    - title
+    - summary
+    - description
+    - $ref
+    - type
+    - format
+    - required
+    - properties
+    - enum
+    - minimum
+    - minLength
+    - maximum
+    - maxLength
+    - pattern
+    - example(s)
+```
+
+**Schema Property**  
+All schema properties are sorted alphabetically, with required properties first and optional last.
+```yaml
+Example:
+  title: Example schema object
+  description: Describes an example schema object.
+  type: object
+  required:
+    - an_object
+    - required_object
+  properties:
+    an_object:
+      $ref: '#/components/schemas/AnObject'
+    required_object:
+      $ref: '#/components/schemas/RequiredObject'
+    an_optional_object:
+      $ref: '#/components/schemas/AnOptionalObject'
+    optional_object:
+      $ref: '#/components/schemas/OptionalObject'
+```
+
+(`...` indicates other objects not covered by those rules)
+
+These rules will be automatically applied within the API bundle process to ensure consistent SFTI API specs. However, to avoid confusion, the structure of the source files (in the `/src` folder) must be preserved manually. 
 
 ## How to Document? Our Documentation Guide
 
@@ -85,29 +222,6 @@ Automated documentation creating tools like Swagger UI support basic markdown fo
 Markdown should be used as follows.
 - for now, use markdown as it seems fit
 - tbd
-
-## Nice to Have
-
-From now on, we highly suggest implementing an order of fields. That means all fields are ordered by a specific rule and will always occur in this way. Omitted fields will be ignored and the order will preserve without those.  
-1. The _summary_ field is always before the _description_ field, since the summary gives an overall description.
-2. For parameters, we will use the following order:
-```
-parameters:
-  - in: path
-    name: exampleParameter
-    description: path parameter
-    required: true
-    schema:
-      type: data type
-      minimum: min
-      maximum: max
-      pattern: '[A-Za-z]{0-9}'
-      default: default value
-    example: this parameter looks like this 
-```
-  
-
-
 ## Example
 In this section, we provide a schematic example that contains a full and well-defined API according to this style and documentation guide.
 ```
