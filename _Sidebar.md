@@ -31,6 +31,9 @@
 - [Release Roadmap Template](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Template)
 - [Release Roadmap Example](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Example)
 
+**Monthly Reports**
+- [Monthly Reports](https://github.com/swissfintechinnovations/.github/wiki/Monthly-Reports)
+
 **Appendix**
 - [Glossary](https://github.com/swissfintechinnovations/.github/wiki/Glossary)
 - [License](https://github.com/swissfintechinnovations/.github/wiki/License)
