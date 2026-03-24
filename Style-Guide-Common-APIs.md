@@ -45,7 +45,7 @@ Use this rule to set a limit to lines length.
 - Truthy  
   As truth values only `true` or `false` should be used.
 
-For any yamllint error you might might not understand (yamllint error messages are sometimes kind of cryptic) please refer to the official [yamllint documentation](https://yamllint.readthedocs.io/en/stable/index.html) and map the defined [rules](https://yamllint.readthedocs.io/en/stable/rules.html) to the SFTI [yamllint configuration file](https://github.com/swissfintechinnovations/.github/blob/main/workflows/.yamllint), since this style guide closely follows those configured rules.
+For any yamllint error you might might not understand (yamllint error messages are sometimes kind of cryptic) please refer to the official [yamllint documentation](https://yamllint.readthedocs.io/en/stable/index.html) and map the defined [rules](https://yamllint.readthedocs.io/en/stable/rules.html) to the SFTI [yamllint configuration file](https://github.com/swissfintechinnovations/.github/blob/main/.github/.yamllint), since this style guide closely follows those configured rules.
 
 **Field order**  
 See Nice to Have section.
@@ -218,7 +218,7 @@ All those fields should be used extensively.
 
 
 Optional Feature:  
-Automated documentation creating tools like Swagger UI support basic markdown for description fields. Unfortunately, online swagger UI (see [here](https://www.common-api.ch/index.php/de/resources-de/swagger-files#/)) does _not_ support this feature. Nevertheless, it may be helpful to use markdown to highlight different or important details.
+Automated documentation creating tools like Swagger UI support basic markdown for description fields. Unfortunately, online swagger UI (see [here](https://editor.swagger.io/)) does _not_ support this feature. Nevertheless, it may be helpful to use markdown to highlight different or important details.
 Markdown should be used as follows.
 - for now, use markdown as it seems fit
 - tbd
