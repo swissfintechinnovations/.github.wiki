@@ -1,5 +1,5 @@
 ```
-  █████╗ ███████╗████████╗██╗        ███████╗ ███████╗
+  █████╗ ███████╗████████╗██╗        ███████╗ ███████╗  01 June 2026 - 30 June 2026
  ██╔═══╝ ██╔════╝╚══██╔══╝██║        ██╔════╝ ██╔══██║
  ╚█████╗ █████╗     ██║   ██║ █████╗ ██║      ███████║ 
   ╚═══██╗██╔══╝     ██║   ██║  ╚═══╝ ██║      ██╔══██║
@@ -7,12 +7,12 @@
  ╚═════╝ ╚═╝        ╚═╝   ╚═╝        ╚══════╝ ╚═╝  ╚═╝  - Working Group -
 ```
 
-# 📅 Monthly Report — June 2026
+# Monthly Report — June 2026
 
-> 🗓️ **Reporting period:** 01 June 2026 – 30 June 2026\
+> 🗓️ **Reporting period:** 01 June 2026 - 30 June 2026\
 > 🏦 **Organisation:** [swissfintechinnovations](https://github.com/swissfintechinnovations)
 
-## 📚 API Specifications
+## API Specifications
 
 SFTI maintains **14** financial-related API specifications across **6** stream repositories.
 
@@ -25,20 +25,20 @@ SFTI maintains **14** financial-related API specifications across **6** stream r
 | Pension | [`ca-pension`](https://github.com/swissfintechinnovations/ca-pension) | 1 |
 | API Security and Consent Management | [`ca-security`](https://github.com/swissfintechinnovations/ca-security) | 0 |
 
-## 🚀 Releases
+## Releases
 
 | Repository | Release | Date | Type |
 |---|---|---|---|
-| [`ca-pension`](https://github.com/swissfintechinnovations/ca-pension) | [ca-pension Release 4.1.0](https://github.com/swissfintechinnovations/ca-pension/releases/tag/v4.1.0) | 25 Jun 2026 | ✅ release |
+| [`ca-pension`](https://github.com/swissfintechinnovations/ca-pension) | [ca-pension Release 4.1.0](https://github.com/swissfintechinnovations/ca-pension/releases/tag/v4.1.0) | 25 Jun 2026 | release |
 
-## 📊 Organisation indicators
+## Organisation indicators
 
 | Indicator | This month |
 |---|---|
-| 🔀 Pull requests | 2 merged · 2 closed · 0 draft · 0 open |
-| 🐛 Issues | 1 new · 0 active · 0 open total |
-| 👥 Contribution | 28 new commits by 5 distinctive contributors |
-| 📖 Wiki | 4 new pages · 9 modified pages |
+| Pull requests | 2 merged · 2 closed · 0 draft · 0 open |
+| Issues | 1 new · 0 active · 0 open total |
+| Contribution | 28 new commits by 5 distinctive contributors |
+| Wiki | 4 new pages · 9 modified pages |
 
 # 📁 SFTI Stream Repositories
 
@@ -330,3 +330,4 @@ SFTI maintains **14** financial-related API specifications across **6** stream r
 ---
 
 _Report generated automatically · github_report_wiki_2026_06.md_
+
