@@ -115,3 +115,10 @@ In short, the [SFTI CA](https://swissfintechinnovations.ch/projects/common-api/)
 
 ## Outlook
 The [SFTI CA](https://swissfintechinnovations.ch/projects/common-api/) focuses on working consistently on the **benefit of end clients**. The objectives pursued are on the one hand to enable a **360-degree view of all assets** localized at financial institutions, insurers and pension funds, both assets and liabilities (loans, insurance contributions). The read-only APIs required for this are relatively easy to specify and implement and can provide great benefits (assets cockpit/dashboard). On the other hand, we aim to standardize APIs for **cross-bank balance sheet-changing operations** (e.g. cross-bank payment initiation). Furthermore, in the context of current initiatives (e.g. e-ID/[swiyu](https://www.eid.admin.ch/de/swiyu-coming-soon-d)) new use cases can arise that rely on standardized and open APIs.
+
+## SFTI Slide Set
+![SFTI Common API](https://github.com/user-attachments/assets/8fc025cc-efa7-4b0b-9247-a9097339016d)
+![SFTI Common API](https://github.com/user-attachments/assets/8fc025cc-efa7-4b0b-9247-a9097339016d)
+![SFTI Common API](https://github.com/user-attachments/assets/8fc025cc-efa7-4b0b-9247-a9097339016d)
+![SFTI Common API](https://github.com/user-attachments/assets/8fc025cc-efa7-4b0b-9247-a9097339016d)
+<img width="1525" height="858" alt="image" src="https://github.com/user-attachments/assets/f6562dcd-69e2-4a41-b08c-3264b5f293e2" />
