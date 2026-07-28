@@ -117,8 +117,41 @@ In short, the [SFTI CA](https://swissfintechinnovations.ch/projects/common-api/)
 The [SFTI CA](https://swissfintechinnovations.ch/projects/common-api/) focuses on working consistently on the **benefit of end clients**. The objectives pursued are on the one hand to enable a **360-degree view of all assets** localized at financial institutions, insurers and pension funds, both assets and liabilities (loans, insurance contributions). The read-only APIs required for this are relatively easy to specify and implement and can provide great benefits (assets cockpit/dashboard). On the other hand, we aim to standardize APIs for **cross-bank balance sheet-changing operations** (e.g. cross-bank payment initiation). Furthermore, in the context of current initiatives (e.g. e-ID/[swiyu](https://www.eid.admin.ch/de/swiyu-coming-soon-d)) new use cases can arise that rely on standardized and open APIs.
 
 ## SFTI Slide Set
-![SFTI Common API](https://github.com/user-attachments/assets/8fc025cc-efa7-4b0b-9247-a9097339016d)
-![SFTI Common API](https://github.com/user-attachments/assets/8fc025cc-efa7-4b0b-9247-a9097339016d)
-![SFTI Common API](https://github.com/user-attachments/assets/8fc025cc-efa7-4b0b-9247-a9097339016d)
-![SFTI Common API](https://github.com/user-attachments/assets/8fc025cc-efa7-4b0b-9247-a9097339016d)
-<img width="1525" height="858" alt="image" src="https://github.com/user-attachments/assets/f6562dcd-69e2-4a41-b08c-3264b5f293e2" />
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/8fc025cc-efa7-4b0b-9247-a9097339016d" />
+
+---
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/f6562dcd-69e2-4a41-b08c-3264b5f293e2" />
+
+---
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/7e727f5e-af4b-4f06-956d-6059a981e8eb" />
+
+---
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/c11e4926-c8ce-41eb-baa6-14364934b8f1" />
+
+---
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/baf6b30f-69de-49d0-8dc5-554471fc175b" />
+
+---
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/e5f4da12-2ef5-44c8-ae0f-ad418a8155a4" />
+
+---
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/f31bb5ca-cd90-4c69-8ce3-53079a82578e" />
+
+---
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/d1d0f7b2-f4f3-4e89-ad6d-1a359ce95458" />
+
+---
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/a3fc3269-24e6-4971-979d-0f4778b7f2ea" />
+
+---
+
+<img width="1525" alt="image" src="https://github.com/user-attachments/assets/3f5a5a59-4ded-4cbd-9abb-be9e27fb8a55" />
+
