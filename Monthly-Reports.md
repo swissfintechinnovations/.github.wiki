@@ -1,3 +1,4 @@
+- [github-report-2026-09](https://github.com/swissfintechinnovations/.github/wiki/github_report_2026_09)
 - [github-report-2026-08](https://github.com/swissfintechinnovations/.github/wiki/github_report_2026_08)
 - [github-report-2026-07](https://github.com/swissfintechinnovations/.github/wiki/github_report_2026_07)
 - [github-report-2026-06](https://github.com/swissfintechinnovations/.github/wiki/github_report_2026_06)
